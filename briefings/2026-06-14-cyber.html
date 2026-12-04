@@ -123,10 +123,6 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 </style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
 <body class="wr-reading"><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
 
-<div class="br-nav">
-<div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
-</div>
-
 <div class="br-wrap">
   <a class="br-back" href="/briefings">&larr; All Briefings</a>
   <div class="br-masthead">Briefings</div>
@@ -143,6 +139,7 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
         <span class="br-entry-date">Sunday, June 14, 2026</span>
       </div>
     </div>
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
     <div class="br-body">
       <p>The vendor's product page for Splunk Enterprise describes it as &quot;the foundation of your security operations centre.&quot; The critical flaw published this week allows unauthenticated remote code execution against that foundation -- an adversary can take control of the monitoring system before presenting a credential, before triggering a logged authentication attempt, before generating the first indicator the monitoring layer was supposed to surface. No authentication event precedes the access. For any APAC institution running Splunk as its primary SIEM under MAS TRM 2021, the attack sequence now reads: compromise the detection infrastructure, then operate inside the network while the detection infrastructure reports normal.</p>
         <p>The MAS TRM 2021 guidelines mandate continuous monitoring of critical systems. They do not specify that the monitoring system must be hardened against unauthenticated remote code execution, because until this week's advisory the assumption was structural rather than stated. HKMA's incident notification obligations begin when an institution &quot;becomes aware&quot; of a breach; an adversary who controls what the SIEM surfaces controls when awareness begins. Splunk's June 2026 security advisory carries the patch. Any APAC institution with an unpatched Splunk deployment is now running its MAS TRM-mandated monitoring layer with an unauthenticated entry point into it.</p>

@@ -123,10 +123,6 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 </style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
 <body class="wr-reading"><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
 
-<div class="br-nav">
-<div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
-</div>
-
 <div class="br-wrap">
   <a class="br-back" href="/briefings">&larr; All Briefings</a>
   <div class="br-masthead">Briefings</div>
@@ -143,6 +139,7 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
         <span class="br-entry-date">Friday, June 26, 2026</span>
       </div>
     </div>
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
     <div class="br-body">
       <p>The Cisco SD-WAN patch notice dated June 2026 describes the vulnerability as a privilege escalation flaw in the vManage component. The CVE-2026 record and Dark Reading's timeline reconstruction show attackers held root-level access on production devices for approximately two months before Cisco's internal detection caught the activity, which is to say the patch notice documents a remediation window, not a discovery window, and those are different clocks measuring different things.</p>
         <p>The operational consequence for APAC financial institutions running SD-WAN as their inter-branch fabric is specific: MAS TRM Guideline 11.2 requires FIs to notify MAS of significant IT security incidents within one hour of detection, but &quot;detection&quot; in this framing means the institution's detection, not Cisco's, and any institution whose network-layer telemetry did not independently surface anomalous privilege use during that two-month window is now holding an audit gap it did not know it had. The fix is not applying the patch, which should already be done. The fix is running your SIEM logs back sixty days against the indicator set Cisco published alongside the CVE, because the question your next MAS examination will ask is not whether you patched, but when you would have known.</p>

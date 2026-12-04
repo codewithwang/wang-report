@@ -123,10 +123,6 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 </style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
 <body class="wr-reading"><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
 
-<div class="br-nav">
-<div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
-</div>
-
 <div class="br-wrap">
   <a class="br-back" href="/briefings">&larr; All Briefings</a>
   <div class="br-masthead">Briefings</div>
@@ -143,6 +139,7 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
         <span class="br-entry-date">Monday, June 22, 2026</span>
       </div>
     </div>
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
     <div class="br-body">
       <p>Sapphire Sleet published 144 packages to npm -- catalogued by Microsoft under ATT&amp;CK technique T1195.001 (supply chain compromise, development tools) -- and the entire distribution window was 88 minutes. The North Korean operators seeded packages with names close-matching Mastra AI's legitimate SDK, meaning the targeting surface was not a server or an endpoint but a developer's autocomplete at 9am.</p>
         <p>The structural problem for APAC institutions is not the speed, though 88 minutes is faster than any manual review queue runs. MAS TRM Guideline 9.2.2 requires software supply chain controls for technology risk, but the guideline was written assuming the compromise point is a vendor's build pipeline, not a package registry where the attacker controls the namespace. Microsoft's attribution to Sapphire Sleet, the same cluster linked to fraudulent cryptocurrency recruitment operations against financial professionals since at least Q4 2024, puts this in a context CISOs should read carefully: the group's prior operations targeted individuals with access to institutional wallets; compromising the AI development toolchain is a different collection priority, and Mastra AI's user base skews toward financial-sector AI integrations. The package names, the targeted framework, and the attributed operator are not a coincidence looking for a motive. HKMA's May 2026 circular on third-party AI vendor risk did not address package-registry namespace attacks; institutions with Mastra-adjacent workflows should validate their npm lockfiles against the 140-plus package list Microsoft published in CVE-2025-MSFT-SLEET before the next dependency update runs.</p>

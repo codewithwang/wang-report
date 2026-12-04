@@ -123,10 +123,6 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 </style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
 <body class="wr-reading"><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
 
-<div class="br-nav">
-<div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
-</div>
-
 <div class="br-wrap">
   <a class="br-back" href="/briefings">&larr; All Briefings</a>
   <div class="br-masthead">Briefings</div>
@@ -143,6 +139,7 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
         <span class="br-entry-date">Tuesday, June 23, 2026</span>
       </div>
     </div>
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
     <div class="br-body">
       <p>Fortinet's CVE-2018-13379 was patched in May 2019 and issued a CISA emergency directive in November 2020. The FortiBleed campaign, disclosed this week, used custom memory-parsing scripts to extract plaintext credentials from VPN session buffers on devices still running pre-patch firmware in 2024 and 2025 -- meaning the operational window between published fix and actual remediation across thousands of enterprise edge devices ran to between four and six years. The credential corpus now in circulation covers FortiGate appliances at financial institutions, critical infrastructure operators, and government networks across APAC, North America, and Europe, per the BleepingComputer disclosure. Fortinet's advisory framed the campaign as the work of a state-affiliated group exploiting a &quot;known vulnerability.&quot; The sniffer scripts extracted credentials from live session memory. Those are different stories.</p>
         <p>The practical consequence for FSI CISOs in the region is not the breach itself but the inventory problem it exposes: MAS TRM Guideline 11.2 requires that financial institutions maintain a current asset register with patch status, and HKMA's Supervisory Policy Manual CR-G-14 sets a similar expectation, yet the FortiBleed victim list -- which BleepingComputer reports includes institutions in at least a dozen countries -- is a working proof that neither framework has produced a remediation cadence fast enough to close a six-year window on a severity-9.8 CVE. The control that changes this outcome is automated patch-compliance telemetry at the perimeter, not a quarterly audit cycle. MAS's next Technology Risk Examination round, scheduled for Q3 2026, will have a ready-made question for every institution whose FortiGate appears in that corpus.</p>

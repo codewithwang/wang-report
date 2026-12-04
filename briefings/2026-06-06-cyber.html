@@ -123,10 +123,6 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 </style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
 <body class="wr-reading"><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
 
-<div class="br-nav">
-<div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
-</div>
-
 <div class="br-wrap">
   <a class="br-back" href="/briefings">&larr; All Briefings</a>
   <div class="br-masthead">Briefings</div>
@@ -143,6 +139,7 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
         <span class="br-entry-date">Saturday, June 6, 2026</span>
       </div>
     </div>
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
     <div class="br-body">
       <p>Microsoft's Defender for Office 365 is the detection layer for Microsoft's own cloud platform. Security researchers published findings Friday showing a Chinese APT group had planted undocumented malware across Microsoft 365 tenant environments, malware that was absent from Defender's known-threat database at the time of publication. The detection layer did not detect it. That gap is also the state of every SIEM rule, every commercial threat-intelligence feed, and every managed detection-and-response playbook currently deployed at any financial institution running M365.</p>
         <p>For APAC financial institutions, the exposure maps to a specific regulatory problem. Microsoft 365 is the dominant productivity and identity platform across the regional sector, with institutions operating under MAS TRM Annex 1 and HKMA Supervisory Policy Manual TM-E-1, both of which require adequate monitoring of cloud environments but specify no behavioral baseline for identity and application-layer persistence. Storm-0558's 2023 campaign involved forged consumer MSA signing keys; those artifacts appeared in M365 unified audit logs before SIEM vendors had detection rules. No signature existed before Friday. Any institution's TM-E-1 log coverage therefore predates this implant's behavioral profile by at least one week, and the audit starts with the Microsoft 365 unified audit log, not the SIEM platform downstream.</p>

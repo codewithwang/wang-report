@@ -123,10 +123,6 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 </style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
 <body class="wr-reading"><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
 
-<div class="br-nav">
-<div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
-</div>
-
 <div class="br-wrap">
   <a class="br-back" href="/briefings">&larr; All Briefings</a>
   <div class="br-masthead">Briefings</div>
@@ -143,6 +139,7 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
         <span class="br-entry-date">Tuesday, June 9, 2026</span>
       </div>
     </div>
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
     <div class="br-body">
       <p>Endpoint detection at APAC financial institutions was tuned to UNC3886's documented Windows tradecraft. The Linux variant of BRICKSTORM, confirmed active this week by security researchers, runs on VMware ESXi hypervisors, infrastructure where the endpoint sensors built against Mandiant's prior UNC3886 reporting have no coverage. UNC3886, the China-nexus intrusion group with a documented pattern targeting defense contractors and telecommunications providers, has extended this persistence implant from guest operating systems into the hypervisor layer, using the same HTTPS command-and-control protocol as prior Windows deployments. The network artifact is identical. The host artifact is absent.</p>
         <p>Neither HKMA's Cybersecurity Fortification Initiative 2.0 nor MAS Technology Risk Management 2021 prescribes detection instrumentation at the bare-metal hypervisor tier; both frameworks address logical separation between environments without specifying what monitors the separation boundary itself. The detection gap is not a misconfiguration. It is a framework gap. From the ESXi layer, an operator running BRICKSTORM can observe guest virtual machines, including the trading systems, core banking middleware, and treasury platforms sitting above them, without generating a host-level alert in any deployed endpoint detection product. The question HKMA's Cyber Resilience Assessment, scheduled to open its Q3 2026 inspection cycle, should be directing at institutions is whether hypervisor-layer telemetry has been activated, not whether it has been purchased.</p>

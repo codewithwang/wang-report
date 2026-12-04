@@ -123,10 +123,6 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 </style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
 <body class="wr-reading"><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
 
-<div class="br-nav">
-<div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
-</div>
-
 <div class="br-wrap">
   <a class="br-back" href="/briefings">&larr; All Briefings</a>
   <div class="br-masthead">Briefings</div>
@@ -143,6 +139,7 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
         <span class="br-entry-date">Saturday, June 20, 2026</span>
       </div>
     </div>
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
     <div class="br-body">
       <p>Vendors selling AI-assisted security operations tools describe the capability as agents that autonomously browse threat intelligence and summarize findings. AutoJack, the technique documented and published this week, shows that any web page those agents browse can embed natural-language instructions the agent interprets as operator commands, including arbitrary code execution on the host system. The threat model shifts. The AI-assisted SOC agent browsing a malware distribution site is not finding malware; it is receiving deployment instructions from the same page hosting it.</p>
         <p>The structural problem for APAC FSI adopters is that AutoJack is not a vulnerability in a named product; it is a property of the inference architecture that all current major agentic frameworks share. There is no patch. MAS TRM 2021 requires pre-deployment risk assessment of AI systems handling sensitive data; the published methodology does not include a test case for adversary-controlled web content injecting operator-level instructions into a running agent, because AutoJack did not have a public proof-of-concept before this week. The only available mitigation is sandboxing the agent's browser process from the host execution environment; as of the AutoJack publication this week, no major agentic framework (LangGraph, AutoGen, CrewAI) ships with that control enabled by default.</p>

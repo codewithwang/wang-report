@@ -123,10 +123,6 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 </style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
 <body class="wr-reading"><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
 
-<div class="br-nav">
-<div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
-</div>
-
 <div class="br-wrap">
   <a class="br-back" href="/briefings">&larr; All Briefings</a>
   <div class="br-masthead">Briefings</div>
@@ -143,6 +139,7 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
         <span class="br-entry-date">Thursday, June 11, 2026</span>
       </div>
     </div>
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div>
     <div class="br-body">
       <p>Microsoft calls Exchange enterprise-grade. The Ghost-Sender authentication bypass, one of 206 vulnerabilities in the June 2026 Patch Tuesday release (Microsoft's largest single-cycle disclosure on record), allows a low-privilege authenticated user to send email appearing to originate from any address on the tenant, and that message passes DMARC validation because it transits the legitimate Exchange relay. A separate Exchange zero-day was confirmed exploited this week for cross-site scripting via Outlook Web Access and patched in the same release. The spoofed message is indistinguishable, under any header-level check currently deployed in the APAC FSI sector, from a legitimate HKMA supervisory notice.</p>
         <p>Dark Reading's June 11 reporting on expanded China-linked and North Korean targeting of APAC financial institutions names the campaign but not the mechanism. Ghost-Sender fills it. An operator with authenticated access to a target's Exchange environment can issue a spoofed supervisory notice (a wire instruction, a data-sharing request, a breach-disclosure demand) that passes every automated header check a compliance team currently has in place. HKMA's Supervisory Policy Manual TM-E-1 specifies authentication controls for electronic banking channels; the manual addresses channel authentication, not impersonation of the supervisory authority itself by an already-authenticated internal principal. MAS TRM patch-management requirements set a 14-day window for critical vulnerabilities in licensed FSIs; for on-premises Exchange deployments running unpatched as of June 11, that clock closes June 25, 2026.</p>
