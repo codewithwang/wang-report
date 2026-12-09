@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The HKJC Read · THE WANG REPORT</title>
+  <meta name="description" content="The HKJC Read: twice-weekly Hong Kong horse-racing data feature by Vivian Wong and Aya Nakamura.">
+  <link rel="canonical" href="https://wangreport.com/hkjc-read">
+  <link rel="alternate" type="application/rss+xml" title="The Wang Report" href="https://wangreport.com/feed.xml">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Wang Report">
+  <meta property="og:locale" content="en_HK">
+  <meta property="og:title" content="The HKJC Read · THE WANG REPORT">
+  <meta property="og:description" content="The HKJC Read: twice-weekly Hong Kong horse-racing data feature by Vivian Wong and Aya Nakamura.">
+  <meta property="og:url" content="https://wangreport.com/hkjc-read">
+  <meta property="og:image" content="https://wangreport.com/img/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The HKJC Read · THE WANG REPORT">
+  <meta name="twitter:description" content="The HKJC Read: twice-weekly Hong Kong horse-racing data feature by Vivian Wong and Aya Nakamura.">
+  <meta name="twitter:image" content="https://wangreport.com/img/og-default.png">
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=08003390ba">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #f7f5f0; color: #1a1a1a; font-family: Georgia, 'Times New Roman', serif; }
+.hr-nav { border-bottom: 1px solid #d8d4c5; background: #f7f5f0; }
+.hr-nav .nav-bar a { color: #1a1a1a; }
+.hr-nav .nav-bar a:hover { color: #006400; }
+.hr-wrap { max-width: 820px; margin: 0 auto; padding: 0 24px 100px; }
+.hr-masthead { text-align: center; padding: 56px 0 14px; }
+.hr-wordmark { font-family: "Courier New", Courier, monospace; font-size: 18px; font-weight: bold; letter-spacing: 6px; color: #006400; text-transform: uppercase; }
+.hr-tagline { font-family: Georgia, serif; font-style: italic; font-size: 14px; color: #555; margin-top: 8px; }
+.hr-rule { border: none; border-top: 3px solid #006400; margin: 18px 0 0; }
+.hr-rule-thin { border: none; border-top: 1px solid #c8c2b0; margin: 4px 0 36px; }
+.hr-byline { display: flex; gap: 18px; align-items: center; padding: 18px 0; margin-bottom: 28px; border-bottom: 1px solid #d8d4c5; }
+.hr-byline-avatar { width: 56px; height: 56px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 2px solid #fff; box-shadow: 0 0 0 1px #c8c2b0; }
+.hr-byline-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hr-byline-text { font-family: Georgia, serif; font-size: 14px; color: #333; line-height: 1.5; }
+.hr-byline-text a { color: #006400; text-decoration: none; font-weight: bold; }
+.hr-byline-role { font-family: "Courier New", Courier, monospace; font-size: 10px; letter-spacing: 1.5px; color: #777; text-transform: uppercase; margin-top: 2px; }
+.hr-explainer { font-family: Georgia, serif; font-size: 16px; line-height: 1.7; color: #222; margin-bottom: 36px; padding: 20px 22px; background: #efeadb; border-left: 4px solid #006400; }
+.hr-piece { margin-bottom: 56px; }
+.hr-piece-meta { font-family: "Courier New", Courier, monospace; font-size: 10px; letter-spacing: 2px; color: #006400; text-transform: uppercase; margin-bottom: 8px; }
+.hr-piece-title { font-family: Georgia, serif; font-size: 28px; font-weight: bold; line-height: 1.25; color: #1a1a1a; margin-bottom: 12px; }
+.hr-piece-deck { font-family: Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.55; color: #444; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid #d8d4c5; }
+.hr-piece h3 { font-family: "Courier New", Courier, monospace; font-size: 12px; font-weight: bold; letter-spacing: 2.5px; color: #006400; text-transform: uppercase; margin: 28px 0 12px; }
+.hr-piece p { font-family: Georgia, serif; font-size: 16px; line-height: 1.75; color: #1a1a1a; margin-bottom: 16px; }
+.hr-section { margin-bottom: 44px; }
+.hr-section-title { font-family: "Courier New", Courier, monospace; font-size: 12px; font-weight: bold; letter-spacing: 3px; color: #006400; text-transform: uppercase; padding-bottom: 8px; border-bottom: 2px solid #006400; margin-bottom: 18px; }
+.hr-archive-item { padding: 14px 0; border-bottom: 1px dotted #c8c2b0; }
+.hr-archive-item a { color: #1a1a1a; text-decoration: none; }
+.hr-archive-item a:hover { color: #006400; }
+.hr-archive-date { font-family: "Courier New", Courier, monospace; font-size: 10px; letter-spacing: 1.5px; color: #777; text-transform: uppercase; }
+.hr-archive-title { font-family: Georgia, serif; font-size: 16px; font-weight: bold; margin-top: 4px; }
+.hr-empty { font-family: Georgia, serif; font-size: 14px; font-style: italic; color: #888; padding: 20px 0; }
+.hr-footer-note { font-family: "Courier New", Courier, monospace; font-size: 10px; color: #888; text-align: center; margin-top: 56px; letter-spacing: 1.5px; }
+/* ── Field Breakdown ─────────────────────────────────── */
+.hr-breakdown { margin-top: 44px; padding-top: 36px; border-top: 2px solid #006400; }
+.hr-bd-note { font-family: Georgia, serif; font-size: 13px; font-style: italic; color: #777; margin-bottom: 28px; }
+.hr-bd-race { margin-bottom: 32px; border-left: 3px solid #c8c2b0; padding-left: 16px; }
+.hr-bd-race-header { margin-bottom: 14px; }
+.hr-bd-race-no { font-family: "Courier New", Courier, monospace; font-size: 11px; font-weight: bold; letter-spacing: 2px; color: #006400; text-transform: uppercase; margin-right: 10px; }
+.hr-bd-race-name { font-family: Georgia, serif; font-size: 15px; font-weight: bold; color: #1a1a1a; margin-right: 10px; }
+.hr-bd-race-meta { font-family: "Courier New", Courier, monospace; font-size: 10px; color: #888; letter-spacing: 1px; }
+.hr-bd-runner { display: flex; gap: 12px; margin-bottom: 10px; align-items: flex-start; }
+.hr-bd-rank { font-family: "Courier New", Courier, monospace; font-size: 11px; font-weight: bold; color: #006400; width: 36px; flex-shrink: 0; padding-top: 2px; }
+.hr-bd-dark-label { color: #8b0000; }
+.hr-bd-dark { border-left: 2px dashed #c8c2b0; padding-left: 12px; margin-left: -15px; margin-top: 4px; }
+.hr-bd-horse { flex: 1; }
+.hr-bd-name { font-family: "Courier New", Courier, monospace; font-size: 13px; font-weight: bold; letter-spacing: 0.5px; color: #1a1a1a; margin-right: 10px; }
+.hr-bd-chips { display: inline-flex; gap: 6px; flex-wrap: wrap; vertical-align: middle; }
+.hr-bd-chip { font-family: "Courier New", Courier, monospace; font-size: 10px; background: #efeadb; color: #555; padding: 1px 6px; border-radius: 2px; white-space: nowrap; }
+.hr-bd-thesis { font-family: Georgia, serif; font-size: 14px; color: #333; line-height: 1.5; margin-top: 4px; }
+.hr-bd-conf { font-family: "Courier New", Courier, monospace; font-size: 11px; letter-spacing: 1px; color: #555; margin-top: 3px; }
+.hr-bd-conf-max { color: #B0241E; font-weight: bold; }
+.hr-bd-conf-why { font-family: Georgia, serif; font-size: 12.5px; font-style: italic; color: #777; letter-spacing: normal; }
+.hr-bd-fullfield { margin: 14px 0 4px; border-top: 1px dashed #d8d2c0; padding-top: 10px; }
+.hr-bd-fullfield > summary { font-family: "Courier New", Courier, monospace; font-size: 10px; font-weight: bold; letter-spacing: 1.5px; color: #006400; text-transform: uppercase; cursor: pointer; padding: 4px 0; list-style: none; }
+.hr-bd-fullfield > summary::-webkit-details-marker { display: none; }
+.hr-bd-fullfield > summary::before { content: "▸ "; display: inline-block; transition: transform 0.15s; }
+.hr-bd-fullfield[open] > summary::before { content: "▾ "; }
+.hr-bd-fullfield-list { list-style: none; padding: 8px 0 4px; margin: 0; counter-reset: ff; }
+.hr-bd-fullfield-list li { display: grid; grid-template-columns: 28px minmax(140px, 1.8fr) 64px 1.2fr 1.2fr; gap: 8px; padding: 4px 0; font-size: 12px; align-items: baseline; border-bottom: 1px dotted #ece6d4; }
+.hr-bd-fullfield-list li:last-child { border-bottom: 0; }
+.hr-ff-draw { font-family: "Courier New", Courier, monospace; font-weight: bold; color: #555; text-align: center; }
+.hr-ff-name { font-family: "Courier New", Courier, monospace; font-weight: bold; color: #1a1a1a; letter-spacing: 0.3px; }
+.hr-ff-rtg { font-family: "Courier New", Courier, monospace; color: #777; font-size: 11px; }
+.hr-ff-jockey { font-family: Georgia, serif; color: #444; font-size: 12px; }
+.hr-ff-trainer { font-family: Georgia, serif; color: #888; font-size: 11px; font-style: italic; }
+@media (max-width: 640px) {
+  .hr-wordmark { font-size: 14px; letter-spacing: 4px; }
+  .hr-byline { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .hr-bd-race-meta { display: block; margin-top: 4px; }
+  .hr-bd-fullfield-list li { grid-template-columns: 24px 1fr 50px; gap: 6px; }
+  .hr-ff-jockey, .hr-ff-trainer { grid-column: 2 / -1; font-size: 11px; padding-left: 0; }
+  .hr-ff-trainer { color: #999; }
+}</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://wangreport.com/#website","name":"The Wang Report","alternateName":"Wang Report","url":"https://wangreport.com","description":"The Wang Report, independent news curation from Hong Kong covering geopolitics, finance, cyber, AI, and culture.","inLanguage":"en","publisher":{"@id":"https://wangreport.com/#organization"}}</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HHENRPSK4D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HHENRPSK4D');
+  </script>
+<style data-wr-reading-fonts>@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-Regular.ttf')}@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-SemiBold.ttf');font-weight:600 900}@font-face{font-family:'Playfair Display';src:url('/fonts/reading/PlayfairDisplay.ttf');font-weight:100 900}</style><style data-wr-reading>
+body.wr-reading { margin:0; background:#F9F8F6; color:#0B1F3A; font-family:Spectral,Georgia,serif; font-size:19px; line-height:1.65; }
+.wr-reading * { box-sizing:border-box; }
+.wr-reading a { color:inherit; text-underline-offset:3px; }
+.wr-reading a:hover { color:#B0241E; }
+.wr-reading .reading-mast { max-width:720px; margin:auto; padding:28px 24px 22px; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-wordmark { font:900 clamp(28px,5vw,42px)/1.15 'Playfair Display',Georgia,serif; text-decoration:none; letter-spacing:-1px; }
+.wr-reading .reading-seal { display:inline-block; background:#B0241E; color:#F9F8F6; font:600 15px/1 Spectral,serif; padding:7px; margin-right:10px; vertical-align:middle; }
+.wr-reading .reading-nav { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:18px; font-size:15px; }
+.wr-reading .reading-nav a { text-decoration:none; }
+.wr-reading .reading-main, .wr-reading .br-wrap, .wr-reading .iss-wrap.view-wrap, .wr-reading .col-wrap { width:100%; max-width:720px; margin:0 auto; padding:32px 24px 64px; }
+.wr-reading h1, .wr-reading h2, .wr-reading .br-title, .wr-reading .iss-lead-title, .wr-reading .col-title { font-family:Spectral,Georgia,serif; color:#0B1F3A; font-weight:600; letter-spacing:-.7px; line-height:1.15; text-wrap:balance; }
+.wr-reading h1, .wr-reading .br-title, .wr-reading .iss-lead-title, .wr-reading .col-title { font-size:clamp(30px,5vw,44px); margin:16px 0 20px; }
+.wr-reading h2 { font-size:28px; }
+.wr-reading .reading-date, .wr-reading .reading-by, .wr-reading .reading-kicker, .wr-reading .reading-foot { font-size:14px; line-height:1.5; }
+.wr-reading .reading-kicker { margin:0 0 10px; font-weight:600; color:#B0241E; }
+.wr-reading .reading-story:nth-of-type(even) .reading-kicker { color:#0B1F3A; }
+.wr-reading .reading-story { padding:26px 0; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-story h2 { margin:0 0 14px; }
+.wr-reading .reading-story p { margin:12px 0; }
+.wr-reading .reading-by, .wr-reading .reading-date { color:#4c5c6d; }
+.wr-reading .reading-weekly { padding:26px 0; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-weekly a { display:block; }
+.wr-reading .reading-foot { margin:32px auto; max-width:720px; padding:0 24px; }
+.wr-reading .br-body p, .wr-reading .iss-lead-body p, .wr-reading .col-para { font:400 19px/1.75 Spectral,Georgia,serif; color:#0B1F3A; text-align:left; }
+.wr-reading .br-title { display:block; }
+.wr-reading .br-special-dek, .wr-reading .iss-lead-dek, .wr-reading .col-deck { font:400 21px/1.5 Spectral,Georgia,serif; color:#0B1F3A; max-width:none; }
+.wr-reading .iss-lead-body { max-width:none; margin:28px 0 0; }
+.wr-reading .iss-lead { margin-top:28px; }
+.wr-reading .iss-title { font:600 20px/1.3 Spectral,Georgia,serif; letter-spacing:0; }
+.wr-reading .earned-hero { margin:28px 0 36px; }
+.wr-reading .earned-hero img { width:100%; height:auto; display:block; aspect-ratio:16/9; object-fit:cover; }
+.wr-reading .earned-hero figcaption { font:400 13px/1.5 Spectral,Georgia,serif; margin-top:8px; }
+.wr-reading img { max-width:100%; }
+.wr-reading .br-body h2, .wr-reading .view-art figcaption { font-family:Spectral,Georgia,serif; }
+.wr-reading .iss-lead-eyebrow { display:none; }
+.wr-reading .take-sources, .wr-reading .sources { overflow-wrap:anywhere; }
+.wr-reading .wr-strip { display:grid !important; grid-template-columns:minmax(0,1fr) minmax(160px,200px) max-content; }
+.wr-reading .wr-strip > span { min-width:0; }
+.wr-reading .wr-strip > span a { white-space:nowrap; }
+.wr-reading .wr-strip input[type="email"] { min-width:0; width:100%; max-width:none !important; }
+.wr-reading .wr-strip button { white-space:nowrap; }
+@media(max-width:600px) { .wr-reading .wr-strip { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:600px) { .wr-reading .reading-main,.wr-reading .br-wrap,.wr-reading .iss-wrap.view-wrap,.wr-reading .col-wrap { padding:24px 20px 48px; } .wr-reading .reading-mast { padding:22px 20px 18px; } }
+</style><style data-reader-inner>
+.wr-reading :is(h1,h2,h3,h4,h5,h6,p,a,span,div,label,input,button,select,textarea,td,th,figcaption){font-family:Spectral,Georgia,serif!important}
+.wr-reading .reading-wordmark{font-family:'Playfair Display',Georgia,serif!important}
+.wr-reading :is(h1,h2,h3,h4,h5,h6){color:#0B1F3A;letter-spacing:0;text-transform:none}
+.wr-reading .reading-mast{text-align:left}
+.wr-reading .br-nav{max-width:none;padding:0;margin:0}
+.wr-reading .standing-disclaimer{font-family:Spectral,Georgia,serif!important}
+body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{max-width:720px;margin:20px auto!important;padding:0 24px}
+.wr-reading :is(.about-content,.privacy-content,.standards-content,.sub-content,.contact-content,.nf-content){max-width:720px;padding:32px 24px;margin:auto}
+.wr-reading :is(.about-content,.privacy-content,.standards-content,.sub-content,.contact-content) p{font-size:19px;color:#0B1F3A}
+.wr-reading .reader-links{max-width:720px;margin:32px auto;padding:24px;border-top:1px solid #d6d7d8;font-size:14px;line-height:1.8}
+.wr-reading .reader-links summary{cursor:pointer}
+.wr-reading .reader-links nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0}
+</style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release></head>
+<body class="wr-reading">
+
+<div class="hr-nav"><style data-wr-reading-fonts>@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-Regular.ttf')}@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-SemiBold.ttf');font-weight:600 900}@font-face{font-family:'Playfair Display';src:url('/fonts/reading/PlayfairDisplay.ttf');font-weight:100 900}</style><style data-wr-reading>
+body.wr-reading { margin:0; background:#F9F8F6; color:#0B1F3A; font-family:Spectral,Georgia,serif; font-size:19px; line-height:1.65; }
+.wr-reading * { box-sizing:border-box; }
+.wr-reading a { color:inherit; text-underline-offset:3px; }
+.wr-reading a:hover { color:#B0241E; }
+.wr-reading .reading-mast { max-width:720px; margin:auto; padding:28px 24px 22px; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-wordmark { font:900 clamp(28px,5vw,42px)/1.15 'Playfair Display',Georgia,serif; text-decoration:none; letter-spacing:-1px; }
+.wr-reading .reading-seal { display:inline-block; background:#B0241E; color:#F9F8F6; font:600 15px/1 Spectral,serif; padding:7px; margin-right:10px; vertical-align:middle; }
+.wr-reading .reading-nav { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:18px; font-size:15px; }
+.wr-reading .reading-nav a { text-decoration:none; }
+.wr-reading .reading-main, .wr-reading .br-wrap, .wr-reading .iss-wrap.view-wrap, .wr-reading .col-wrap { width:100%; max-width:720px; margin:0 auto; padding:32px 24px 64px; }
+.wr-reading h1, .wr-reading h2, .wr-reading .br-title, .wr-reading .iss-lead-title, .wr-reading .col-title { font-family:Spectral,Georgia,serif; color:#0B1F3A; font-weight:600; letter-spacing:-.7px; line-height:1.15; text-wrap:balance; }
+.wr-reading h1, .wr-reading .br-title, .wr-reading .iss-lead-title, .wr-reading .col-title { font-size:clamp(30px,5vw,44px); margin:16px 0 20px; }
+.wr-reading h2 { font-size:28px; }
+.wr-reading .reading-date, .wr-reading .reading-by, .wr-reading .reading-kicker, .wr-reading .reading-foot { font-size:14px; line-height:1.5; }
+.wr-reading .reading-kicker { margin:0 0 10px; font-weight:600; color:#B0241E; }
+.wr-reading .reading-story:nth-of-type(even) .reading-kicker { color:#0B1F3A; }
+.wr-reading .reading-story { padding:26px 0; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-story h2 { margin:0 0 14px; }
+.wr-reading .reading-story p { margin:12px 0; }
+.wr-reading .reading-by, .wr-reading .reading-date { color:#4c5c6d; }
+.wr-reading .reading-weekly { padding:26px 0; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-weekly a { display:block; }
+.wr-reading .reading-foot { margin:32px auto; max-width:720px; padding:0 24px; }
+.wr-reading .br-body p, .wr-reading .iss-lead-body p, .wr-reading .col-para { font:400 19px/1.75 Spectral,Georgia,serif; color:#0B1F3A; text-align:left; }
+.wr-reading .br-title { display:block; }
+.wr-reading .br-special-dek, .wr-reading .iss-lead-dek, .wr-reading .col-deck { font:400 21px/1.5 Spectral,Georgia,serif; color:#0B1F3A; max-width:none; }
+.wr-reading .iss-lead-body { max-width:none; margin:28px 0 0; }
+.wr-reading .iss-lead { margin-top:28px; }
+.wr-reading .iss-title { font:600 20px/1.3 Spectral,Georgia,serif; letter-spacing:0; }
+.wr-reading .earned-hero { margin:28px 0 36px; }
+.wr-reading .earned-hero img { width:100%; height:auto; display:block; aspect-ratio:16/9; object-fit:cover; }
+.wr-reading .earned-hero figcaption { font:400 13px/1.5 Spectral,Georgia,serif; margin-top:8px; }
+.wr-reading img { max-width:100%; }
+.wr-reading .br-body h2, .wr-reading .view-art figcaption { font-family:Spectral,Georgia,serif; }
+.wr-reading .iss-lead-eyebrow { display:none; }
+.wr-reading .take-sources, .wr-reading .sources { overflow-wrap:anywhere; }
+.wr-reading .wr-strip { display:grid !important; grid-template-columns:minmax(0,1fr) minmax(160px,200px) max-content; }
+.wr-reading .wr-strip > span { min-width:0; }
+.wr-reading .wr-strip > span a { white-space:nowrap; }
+.wr-reading .wr-strip input[type="email"] { min-width:0; width:100%; max-width:none !important; }
+.wr-reading .wr-strip button { white-space:nowrap; }
+@media(max-width:600px) { .wr-reading .wr-strip { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:600px) { .wr-reading .reading-main,.wr-reading .br-wrap,.wr-reading .iss-wrap.view-wrap,.wr-reading .col-wrap { padding:24px 20px 48px; } .wr-reading .reading-mast { padding:22px 20px 18px; } }
+</style><style data-reader-inner>
+.wr-reading :is(h1,h2,h3,h4,h5,h6,p,a,span,div,label,input,button,select,textarea,td,th,figcaption){font-family:Spectral,Georgia,serif!important}
+.wr-reading .reading-wordmark{font-family:'Playfair Display',Georgia,serif!important}
+.wr-reading :is(h1,h2,h3,h4,h5,h6){color:#0B1F3A;letter-spacing:0;text-transform:none}
+.wr-reading .reading-mast{text-align:left}
+.wr-reading .br-nav{max-width:none;padding:0;margin:0}
+.wr-reading .standing-disclaimer{font-family:Spectral,Georgia,serif!important}
+body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{max-width:720px;margin:20px auto!important;padding:0 24px}
+.wr-reading :is(.about-content,.privacy-content,.standards-content,.sub-content,.contact-content,.nf-content){max-width:720px;padding:32px 24px;margin:auto}
+.wr-reading :is(.about-content,.privacy-content,.standards-content,.sub-content,.contact-content) p{font-size:19px;color:#0B1F3A}
+.wr-reading .reader-links{max-width:720px;margin:32px auto;padding:24px;border-top:1px solid #d6d7d8;font-size:14px;line-height:1.8}
+.wr-reading .reader-links summary{cursor:pointer}
+.wr-reading .reader-links nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0}
+</style><header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header><div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div></div>
+
+<div class="hr-wrap">
+  <div class="hr-masthead">
+    <div class="hr-wordmark">The HKJC Read</div>
+    <div class="hr-tagline">A Wang Report Data Feature &middot; Vivian Wong &amp; Pris Yeung</div>
+    <hr class="hr-rule">
+    <hr class="hr-rule-thin">
+  </div>
+
+  <div class="hr-byline">
+    <a href="/masthead/vivian-wong" class="hr-byline-avatar"><img src="/masthead/img/vivian-wong.png" alt="Vivian Wong"></a>
+    <a href="/masthead/priscilla-yeung" class="hr-byline-avatar"><img src="/masthead/img/priscilla-yeung.png" alt="Priscilla Yeung"></a>
+    <div class="hr-byline-text">
+      By <a href="/masthead/vivian-wong">Vivian Wong</a> (Sports Desk, Research Editor)<br>
+      with <a href="/masthead/priscilla-yeung">Priscilla Yeung</a> (Gaming/Interactive Correspondent)
+      <div class="hr-byline-role">Twice weekly &middot; race-day mornings</div>
+    </div>
+  </div>
+
+  <p class="hr-explainer">The HKJC Read is the Wang Report's twice-weekly data-journalism feature on Hong Kong horse racing. It publishes race-day mornings before the first post at Sha Tin (Sunday) or Happy Valley (Wednesday), analyzing the field and the institutional context using the publication's data tooling. Alongside the analysis it runs the HK$200 Exercise, a tracked paper-betting record: one pick for every race, logged before the first post with the horse number, the bet and the reasons, HK$200 a pick in confidence order until the week's HK$1,000 is used, the rest logged as passes, every pick settled in public against HKJC's official dividends. It is not betting advice.</p>
+  <div class="hr-section">
+    <div class="hr-section-title">Filed 2026-12-09</div>
+    <div class="hr-piece">
+    <div class="hr-piece-meta">Happy Valley &middot; Wednesday evening meeting &middot; 2026-12-09</div>
+    <div class="hr-piece-title">Same Class, Different Evidence</div>
+    <div class="hr-piece-deck">Happy Valley’s five Class 4 races put the evening’s central question in focus: how much of a market price belongs to ability, and how much to the assignment?</div>
+    <h3>The repeated test</h3><p>Happy Valley’s Wednesday meeting on December 9 concentrates its most useful comparison in the middle of the card: five Class 4 races, all with 12 runners, sharing a 60–40 rating band across three distances. The question is what the market makes of differences that the class label conceals. Races 2 and 5 cover 1650 metres; Races 3 and 6 cover 1200 metres; Race 4 supplies the solitary 1000-metre test. Those repeated distances offer a framework for comparing how money prices each assignment, although separate fields prevent a controlled experiment. Sixty of the evening’s 108 scheduled runner slots sit in this one class. That concentration makes the ordinary handicap the meeting’s centre of gravity. The closing Class 2 contest carries the highest rating band, but the evening’s recurring analytical problem arrives much earlier.</p>
+<h3>Price the assignment</h3><p>A shared rating band establishes eligibility; it does not establish equivalent prospects under tonight’s conditions. At Happy Valley, the relationship between starting position, early speed and the route into a bend belongs inside any reading of a price. A runner whose recent finishing positions look modest may have spent those races covering extra ground. Another may bring a cleaner record earned from economical trips. Neither pattern is established by the supplied summary, which contains no runner identities, draws, weights, sectional times or individual form. It therefore supports no claim that a particular horse is misunderstood. The same discipline applies to the money: no pool totals or timestamped prices accompany this morning’s card. Once those observations are available, a shortening price becomes interesting when it can be set against the horse’s likely trip and demonstrated ability at the distance. Agreement strengthens an explanation. Disagreement creates a research question, requiring evidence from the field before it earns a conclusion.</p>
+<h3>Follow the sequence</h3><p>The sequence gives that research a second dimension. The meeting moves from Class 5 through five Class 4 races, then two Class 3 contests, before finishing at Class 2 over 1800 metres. A change in betting activity across that progression needs a denominator: larger turnover alone cannot establish stronger conviction, and a shortening win price cannot establish that the place pool or exotic pools tell the same story. Nor does the repeated 12-runner field size make those pools interchangeable. Their payout structures ask different questions of the same runners. Any account of concentrated support should identify the pool, the observation time and the share of money involved, then return to the trip and form. That is the frame this meeting supplies: repeated class and distance labels against which each field’s differences can be examined. The informative gap is between what a price appears to assert and what the available racing evidence can actually support.</p>
+    <div class="hr-breakdown">
+  <div class="hr-section-title">Field Breakdown &middot; Vivian Wong</div>
+  <p class="hr-bd-note">Top 3 contenders by rating and form, plus one dark horse per race. Not selections -- structural reads of the field. Tap "Full field" to see every runner.</p>
+  
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 1</span>
+        <span class="hr-bd-race-name">LEIGHTON HANDICAP</span>
+        <span class="hr-bd-race-meta">Class 5 &middot; 1200M Turf &middot; Going: Good &middot; Rating: 40-0</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">CASA PRIMO</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 40</span>
+            <span class="hr-bd-chip">Draw 7</span>
+            <span class="hr-bd-chip">B Avdulla</span>
+          </span>
+          <div class="hr-bd-thesis">Joint-highest rated and improving through third to second, CASA PRIMO has the strongest recent evidence among the 40-rated runners despite an outside-half draw.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">Consecutive placings support the rating, although stall seven adds a positioning constraint.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">SUPER DRAGON</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 40</span>
+            <span class="hr-bd-chip">Draw 8</span>
+            <span class="hr-bd-chip">A Badel</span>
+          </span>
+          <div class="hr-bd-thesis">SUPER DRAGON combines a joint-top rating with consecutive fourth and third finishes, though stall eight makes an economical passage less straightforward.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">Recent form is improving, but the wide draw limits confidence.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">LEGEND STAR</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 40</span>
+            <span class="hr-bd-chip">Draw 9</span>
+            <span class="hr-bd-chip">J McDonald</span>
+          </span>
+          <div class="hr-bd-thesis">LEGEND STAR retains a ratings claim through earlier second and third finishes, but the latest eighth and stall nine weaken that case.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 2/5</span> &middot; <span class="hr-bd-conf-why">Two placings remain relevant, but the latest regression and wide draw pull against them.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">FOREVER FANCY</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 37</span>
+            <span class="hr-bd-chip">Draw 5</span>
+            <span class="hr-bd-chip">C Y Ho</span>
+          </span>
+          <div class="hr-bd-thesis">FOREVER FANCY carries three pounds less than the top-rated quartet and draws inside the three selections, with consecutive thirds preceding the latest tenth.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 2/5</span> &middot; <span class="hr-bd-conf-why">The draw and weight offer concrete advantages, but the latest tenth interrupts the earlier placed form.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">I AM BACK</span><span class="hr-ff-rtg">Rtg 40</span><span class="hr-ff-jockey">J Moreira</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">ALWAYS FLUKE</span><span class="hr-ff-rtg">Rtg 28</span><span class="hr-ff-jockey">M Barzalona</span><span class="hr-ff-trainer">W Y So</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">MARVEL AND GOLD</span><span class="hr-ff-rtg">Rtg 32</span><span class="hr-ff-jockey">C L Chau (-2)</span><span class="hr-ff-trainer">C H Yip</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">SEA DIAMOND</span><span class="hr-ff-rtg">Rtg 35</span><span class="hr-ff-jockey">R Ryan</span><span class="hr-ff-trainer">P C Ng</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">FOREVER FANCY</span><span class="hr-ff-rtg">Rtg 37</span><span class="hr-ff-jockey">C Y Ho</span><span class="hr-ff-trainer">K W Lui</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">CONCORDE STAR</span><span class="hr-ff-rtg">Rtg 29</span><span class="hr-ff-jockey">J Orman</span><span class="hr-ff-trainer">Y S Tsui</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">CASA PRIMO</span><span class="hr-ff-rtg">Rtg 40</span><span class="hr-ff-jockey">B Avdulla</span><span class="hr-ff-trainer">C W Chang</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">SUPER DRAGON</span><span class="hr-ff-rtg">Rtg 40</span><span class="hr-ff-jockey">A Badel</span><span class="hr-ff-trainer">M Newnham</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">LEGEND STAR</span><span class="hr-ff-rtg">Rtg 40</span><span class="hr-ff-jockey">J McDonald</span><span class="hr-ff-trainer">C S Shum</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">BEAUTY GEMINI</span><span class="hr-ff-rtg">Rtg 31</span><span class="hr-ff-jockey">A Atzeni</span><span class="hr-ff-trainer">A S Cruz</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">TACTICAL COMMAND</span><span class="hr-ff-rtg">Rtg 36</span><span class="hr-ff-jockey">D B McMonagle</span><span class="hr-ff-trainer">J Richards</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">MY FLYING ANGEL</span><span class="hr-ff-rtg">Rtg 23</span><span class="hr-ff-jockey">M F Poon</span><span class="hr-ff-trainer">F C Lor</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 2</span>
+        <span class="hr-bd-race-name">MORRISON HILL HANDICAP</span>
+        <span class="hr-bd-race-meta">Class 4 &middot; 1650M Turf &middot; Going: Good &middot; Rating: 60-40</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">GRIT SPIRIT</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 60</span>
+            <span class="hr-bd-chip">Draw 6</span>
+            <span class="hr-bd-chip">C L Chau (-2)</span>
+          </span>
+          <div class="hr-bd-thesis">GRIT SPIRIT reaches the joint-top rating after a win, with Chau's two-pound claim softening the burden of a six-point rise.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">A latest win and useful claim support the case, with the higher mark the principal test.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">A AMERIC TE SPECSO</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 60</span>
+            <span class="hr-bd-chip">Draw 7</span>
+            <span class="hr-bd-chip">A Atzeni</span>
+          </span>
+          <div class="hr-bd-thesis">A AMERIC TE SPECSO has a joint-top rating and a latest fifth, but no placing in six supplied starts makes this chiefly a ratings selection.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 2/5</span> &middot; <span class="hr-bd-conf-why">The rating provides standing in this field, but repeated unplaced finishes offer limited reinforcement.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">BUCEPHALAS</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 53</span>
+            <span class="hr-bd-chip">Draw 11</span>
+            <span class="hr-bd-chip">L Ferraris</span>
+          </span>
+          <div class="hr-bd-thesis">BUCEPHALAS earns preference over higher-rated but unplaced rivals through a latest win, although a five-point rise and wide 1650M draw complicate the follow-up.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">The win is current evidence, but earlier poor form and stall eleven prevent a stronger assessment.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">KWAI CHUNG TALENTS</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 48</span>
+            <span class="hr-bd-chip">Draw 3</span>
+            <span class="hr-bd-chip">M L Yeung</span>
+          </span>
+          <div class="hr-bd-thesis">KWAI CHUNG TALENTS brings six consecutive top-five finishes and an inside draw that offers scope to conserve ground over 1650M.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">A fourth following a win and two placings combines with stall three and a light 123-pound weight.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">YOU ARE MINE</span><span class="hr-ff-rtg">Rtg 52</span><span class="hr-ff-jockey">L Hewitson</span><span class="hr-ff-trainer">D Eustace</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">DECISION LINK</span><span class="hr-ff-rtg">Rtg 50</span><span class="hr-ff-jockey">J Moreira</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">KWAI CHUNG TALENTS</span><span class="hr-ff-rtg">Rtg 48</span><span class="hr-ff-jockey">M L Yeung</span><span class="hr-ff-trainer">C W Chang</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">ROAD TO GLORY</span><span class="hr-ff-rtg">Rtg 48</span><span class="hr-ff-jockey">M Barzalona</span><span class="hr-ff-trainer">J Richards</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">SILVERY KNIGHT</span><span class="hr-ff-rtg">Rtg 44</span><span class="hr-ff-jockey">H Doyle</span><span class="hr-ff-trainer">D J Whyte</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">GRIT SPIRIT</span><span class="hr-ff-rtg">Rtg 60</span><span class="hr-ff-jockey">C L Chau (-2)</span><span class="hr-ff-trainer">F C Lor</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">A AMERIC TE SPECSO</span><span class="hr-ff-rtg">Rtg 60</span><span class="hr-ff-jockey">A Atzeni</span><span class="hr-ff-trainer">J Size</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">MASTER TRILLION</span><span class="hr-ff-rtg">Rtg 52</span><span class="hr-ff-jockey">J Orman</span><span class="hr-ff-trainer">D J Hall</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">LEAPING STAR</span><span class="hr-ff-rtg">Rtg 47</span><span class="hr-ff-jockey">H Bentley</span><span class="hr-ff-trainer">D A Hayes</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">STORM RUNNER</span><span class="hr-ff-rtg">Rtg 46</span><span class="hr-ff-jockey">H Y Yuen (-7)</span><span class="hr-ff-trainer">P C Ng</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">BUCEPHALAS</span><span class="hr-ff-rtg">Rtg 53</span><span class="hr-ff-jockey">L Ferraris</span><span class="hr-ff-trainer">W K Mo</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">DARYL FLASH</span><span class="hr-ff-rtg">Rtg 58</span><span class="hr-ff-jockey">M Guyon</span><span class="hr-ff-trainer">Y S Tsui</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 3</span>
+        <span class="hr-bd-race-name">SPORTS HANDICAP</span>
+        <span class="hr-bd-race-meta">Class 4 &middot; 1200M Turf &middot; Going: Good &middot; Rating: 60-40</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">KING LOTUS</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 60</span>
+            <span class="hr-bd-chip">Draw 3</span>
+            <span class="hr-bd-chip">Z Purton</span>
+          </span>
+          <div class="hr-bd-thesis">KING LOTUS leads the ratings by four points and pairs a latest third with stall three and Purton aboard.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">The top rating, recent placing and inside draw align, although earlier form is mixed.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">GALLANT DESIGN</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 56</span>
+            <span class="hr-bd-chip">Draw 2</span>
+            <span class="hr-bd-chip">J McDonald</span>
+          </span>
+          <div class="hr-bd-thesis">GALLANT DESIGN has finished in the first five throughout the supplied sequence and comes off a second with McDonald riding from stall two.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">Repeated placings and an inside draw provide strong support, with the seven-day turnaround a qualification.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">WORLD HERO</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 55</span>
+            <span class="hr-bd-chip">Draw 10</span>
+            <span class="hr-bd-chip">D B McMonagle</span>
+          </span>
+          <div class="hr-bd-thesis">WORLD HERO's latest fifth follows fourth and second finishes, giving the 55-rated runner a defensible form case despite stall ten.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">Three successive top-five finishes support inclusion, but the wide draw reduces the margin for an economical trip.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">WINNING MACHINE</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 54</span>
+            <span class="hr-bd-chip">Draw 8</span>
+            <span class="hr-bd-chip">J Moreira</span>
+          </span>
+          <div class="hr-bd-thesis">WINNING MACHINE carries six pounds less than KING LOTUS while bringing two wins and four placings from six starts under a Moreira booking.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">Every supplied finish is in the first three, although stall eight is less helpful than the leading contenders' inside gates.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">FIND MY LOVE</span><span class="hr-ff-rtg">Rtg 54</span><span class="hr-ff-jockey">M Guyon</span><span class="hr-ff-trainer">D J Whyte</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">GALLANT DESIGN</span><span class="hr-ff-rtg">Rtg 56</span><span class="hr-ff-jockey">J McDonald</span><span class="hr-ff-trainer">J Richards</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">KING LOTUS</span><span class="hr-ff-rtg">Rtg 60</span><span class="hr-ff-jockey">Z Purton</span><span class="hr-ff-trainer">M Newnham</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">GENIUS BABY</span><span class="hr-ff-rtg">Rtg 43</span><span class="hr-ff-jockey">K Teetan</span><span class="hr-ff-trainer">B Crawford</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">BOSSANOVA</span><span class="hr-ff-rtg">Rtg 52</span><span class="hr-ff-jockey">K C Leung</span><span class="hr-ff-trainer">W K Mo</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">ENDURANCE EXPRESS</span><span class="hr-ff-rtg">Rtg 56</span><span class="hr-ff-jockey">R Ryan</span><span class="hr-ff-trainer">P F Yiu</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">CLASSIC TRIPLE</span><span class="hr-ff-rtg">Rtg 41</span><span class="hr-ff-jockey">M L Yeung</span><span class="hr-ff-trainer">W Y So</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">WINNING MACHINE</span><span class="hr-ff-rtg">Rtg 54</span><span class="hr-ff-jockey">J Moreira</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">BEAUTY THUNDER</span><span class="hr-ff-rtg">Rtg 53</span><span class="hr-ff-jockey">H Y Yuen (-7)</span><span class="hr-ff-trainer">J Cummings</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">WORLD HERO</span><span class="hr-ff-rtg">Rtg 55</span><span class="hr-ff-jockey">D B McMonagle</span><span class="hr-ff-trainer">D A Hayes</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">GRAND NOVA</span><span class="hr-ff-rtg">Rtg 54</span><span class="hr-ff-jockey">B Avdulla</span><span class="hr-ff-trainer">J Size</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">ENJOY GOLF</span><span class="hr-ff-rtg">Rtg 41</span><span class="hr-ff-jockey">H Bentley</span><span class="hr-ff-trainer">F C Lor</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 4</span>
+        <span class="hr-bd-race-name">LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 1ST LEG</span>
+        <span class="hr-bd-race-meta">Class 4 &middot; 1000M Turf &middot; Going: Good &middot; Rating: 60-40</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">JEDI SPURS</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 60</span>
+            <span class="hr-bd-chip">Draw 3</span>
+            <span class="hr-bd-chip">C Y Ho</span>
+          </span>
+          <div class="hr-bd-thesis">JEDI SPURS shares the top rating and draws three, with a win and two seconds preceding the latest eighth.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">The earlier sequence and inside draw support inclusion, but the latest eighth and 45-day break temper confidence.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">SUPERB KING</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 60</span>
+            <span class="hr-bd-chip">Draw 4</span>
+            <span class="hr-bd-chip">D B McMonagle</span>
+          </span>
+          <div class="hr-bd-thesis">SUPERB KING combines a joint-top rating and stall four with a win two starts ago, though the latest sixth interrupts that progress.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">A recent win and useful draw are positives, balanced by the latest unplaced finish.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">INCREDIBLE MOMENT</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 59</span>
+            <span class="hr-bd-chip">Draw 9</span>
+            <span class="hr-bd-chip">R Moore</span>
+          </span>
+          <div class="hr-bd-thesis">INCREDIBLE MOMENT sits just one point below the top pair and brings a third following a win and second, with stall nine the main complication.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">Three consecutive top-three finishes strongly support the rating, although the wide sprint draw remains a constraint.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">RUBY THRIVE</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 57</span>
+            <span class="hr-bd-chip">Draw 1</span>
+            <span class="hr-bd-chip">C Lemaire</span>
+          </span>
+          <div class="hr-bd-thesis">RUBY THRIVE draws the rail under Lemaire and carries three pounds less than the top pair after six consecutive top-four finishes.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">Consistent form, an inside gate and a modest weight concession provide several supporting angles.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">RUBY THRIVE</span><span class="hr-ff-rtg">Rtg 57</span><span class="hr-ff-jockey">C Lemaire</span><span class="hr-ff-trainer">K L Man</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">MASTER CHAMPION</span><span class="hr-ff-rtg">Rtg 53</span><span class="hr-ff-jockey">W Buick</span><span class="hr-ff-trainer">P C Ng</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">JEDI SPURS</span><span class="hr-ff-rtg">Rtg 60</span><span class="hr-ff-jockey">C Y Ho</span><span class="hr-ff-trainer">D A Hayes</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">SUPERB KING</span><span class="hr-ff-rtg">Rtg 60</span><span class="hr-ff-jockey">D B McMonagle</span><span class="hr-ff-trainer">K W Lui</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">COUNTRY PRIDE</span><span class="hr-ff-rtg">Rtg 52</span><span class="hr-ff-jockey">J Moreira</span><span class="hr-ff-trainer">J Size</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">HARMONY FIRE</span><span class="hr-ff-rtg">Rtg 46</span><span class="hr-ff-jockey">C L Chau</span><span class="hr-ff-trainer">D J Whyte</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">SUPREME VOYAGER</span><span class="hr-ff-rtg">Rtg 48</span><span class="hr-ff-jockey">M Barzalona</span><span class="hr-ff-trainer">C H Yip</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">GOLDEN FRIENDSHIP</span><span class="hr-ff-rtg">Rtg 43</span><span class="hr-ff-jockey">R King</span><span class="hr-ff-trainer">K H Ting</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">INCREDIBLE MOMENT</span><span class="hr-ff-rtg">Rtg 59</span><span class="hr-ff-jockey">R Moore</span><span class="hr-ff-trainer">P C Ng</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">COMET RADIANCE</span><span class="hr-ff-rtg">Rtg 43</span><span class="hr-ff-jockey">S Osborne</span><span class="hr-ff-trainer">A S Cruz</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">LOOKING BRIGHT</span><span class="hr-ff-rtg">Rtg 50</span><span class="hr-ff-jockey">J McDonald</span><span class="hr-ff-trainer">F C Lor</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">SUPER SIXTY</span><span class="hr-ff-rtg">Rtg 55</span><span class="hr-ff-jockey">Z Purton</span><span class="hr-ff-trainer">C Fownes</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 5</span>
+        <span class="hr-bd-race-name">LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 2ND LEG</span>
+        <span class="hr-bd-race-meta">Class 4 &middot; 1650M Turf &middot; Going: Good &middot; Rating: 60-40</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">WIN METHOD</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 60</span>
+            <span class="hr-bd-chip">Draw 5</span>
+            <span class="hr-bd-chip">C Y Ho</span>
+          </span>
+          <div class="hr-bd-thesis">WIN METHOD heads the ratings and has a third two starts ago to support inclusion, although the latest sixth leaves the recent evidence mixed.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">The top mark and recent placing are credible, but three of the latest four finishes were outside the first five.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">SKY DEEP</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 58</span>
+            <span class="hr-bd-chip">Draw 4</span>
+            <span class="hr-bd-chip">C L Chau</span>
+          </span>
+          <div class="hr-bd-thesis">SKY DEEP draws four and has three seconds in the supplied sequence, giving the second-highest-rated runner a case beyond the latest eighth.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">Repeated seconds and an inside-half draw support the selection, with the latest regression limiting confidence.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">ABSOLUTE HONOUR</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 57</span>
+            <span class="hr-bd-chip">Draw 3</span>
+            <span class="hr-bd-chip">J McDonald</span>
+          </span>
+          <div class="hr-bd-thesis">ABSOLUTE HONOUR has stall three and McDonald to complement a win two starts ago, but the latest tenth requires caution.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 2/5</span> &middot; <span class="hr-bd-conf-why">The draw and earlier winning form help, while a latest tenth after that win creates substantial uncertainty.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">CHEERFUL WONGCHOY</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 52</span>
+            <span class="hr-bd-chip">Draw 11</span>
+            <span class="hr-bd-chip">W Buick</span>
+          </span>
+          <div class="hr-bd-thesis">CHEERFUL WONGCHOY brings consecutive wins and carries eight pounds less than WIN METHOD, although Buick must negotiate stall eleven over 1650M.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">Back-to-back wins provide a clear form edge, offset by a six-point rise and wide draw.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">LUCK IS BACK</span><span class="hr-ff-rtg">Rtg 51</span><span class="hr-ff-jockey">M Barzalona</span><span class="hr-ff-trainer">P C Ng</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">RED BRICK WARRIOR</span><span class="hr-ff-rtg">Rtg 44</span><span class="hr-ff-jockey">R King</span><span class="hr-ff-trainer">D Eustace</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">ABSOLUTE HONOUR</span><span class="hr-ff-rtg">Rtg 57</span><span class="hr-ff-jockey">J McDonald</span><span class="hr-ff-trainer">F C Lor</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">SKY DEEP</span><span class="hr-ff-rtg">Rtg 58</span><span class="hr-ff-jockey">C L Chau</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">WIN METHOD</span><span class="hr-ff-rtg">Rtg 60</span><span class="hr-ff-jockey">C Y Ho</span><span class="hr-ff-trainer">C S Shum</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">AMAZING GAZE</span><span class="hr-ff-rtg">Rtg 52</span><span class="hr-ff-jockey">R Moore</span><span class="hr-ff-trainer">D A Hayes</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">FLYING AMANI</span><span class="hr-ff-rtg">Rtg 45</span><span class="hr-ff-jockey">S Osborne</span><span class="hr-ff-trainer">D J Hall</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">ABSOLUTE AWAKENED</span><span class="hr-ff-rtg">Rtg 52</span><span class="hr-ff-jockey">J Moreira</span><span class="hr-ff-trainer">D A Hayes</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">VERMILION TEMPEST</span><span class="hr-ff-rtg">Rtg 56</span><span class="hr-ff-jockey">C Lemaire</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">VIVA FIRECRACKER</span><span class="hr-ff-rtg">Rtg 51</span><span class="hr-ff-jockey">Z Purton</span><span class="hr-ff-trainer">A S Cruz</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">CHEERFUL WONGCHOY</span><span class="hr-ff-rtg">Rtg 52</span><span class="hr-ff-jockey">W Buick</span><span class="hr-ff-trainer">D J Whyte</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">FLYING BOOM</span><span class="hr-ff-rtg">Rtg 51</span><span class="hr-ff-jockey">D B McMonagle</span><span class="hr-ff-trainer">C W Chang</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 6</span>
+        <span class="hr-bd-race-name">SPORTS HANDICAP</span>
+        <span class="hr-bd-race-meta">Class 4 &middot; 1200M Turf &middot; Going: Good &middot; Rating: 60-40</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">DRAGON FOUR SEAS</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 55</span>
+            <span class="hr-bd-chip">Draw 6</span>
+            <span class="hr-bd-chip">H Y Yuen (-7)</span>
+          </span>
+          <div class="hr-bd-thesis">DRAGON FOUR SEAS tops the ratings after a latest second, with Yuen's seven-pound claim reducing the listed 132-pound burden.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">The latest placing, highest rating and substantial claim align, although preceding form is uneven.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">CLOUD NINE</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 53</span>
+            <span class="hr-bd-chip">Draw 4</span>
+            <span class="hr-bd-chip">Z Purton</span>
+          </span>
+          <div class="hr-bd-thesis">CLOUD NINE draws four under Purton and has three seconds in the supplied sequence, despite slipping to seventh most recently.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">Repeated placed form and a useful draw support the case, but the latest seventh prevents a higher rating.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">THE PERFECT MATCH</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 53</span>
+            <span class="hr-bd-chip">Draw 7</span>
+            <span class="hr-bd-chip">C L Chau (-2)</span>
+          </span>
+          <div class="hr-bd-thesis">THE PERFECT MATCH offers six consecutive top-five finishes at a joint-second-highest rating, with Chau claiming two pounds.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">Consistent recent finishes and a claim support confidence, though the latest two fourths fall short of placed form.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">NAVAS G</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 47</span>
+            <span class="hr-bd-chip">Draw 1</span>
+            <span class="hr-bd-chip">J Orman</span>
+          </span>
+          <div class="hr-bd-thesis">NAVAS G gets the rail and carries eight pounds less than the topweight before claims, with second and third finishes preceding the latest fifth.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">An inside draw, low weight and three consecutive top-five finishes offset the lower rating.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">NAVAS G</span><span class="hr-ff-rtg">Rtg 47</span><span class="hr-ff-jockey">J Orman</span><span class="hr-ff-trainer">D J Whyte</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">SYNERGY IN ACTION</span><span class="hr-ff-rtg">Rtg 45</span><span class="hr-ff-jockey">C Y Ho</span><span class="hr-ff-trainer">P C Ng</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">KINGDOM</span><span class="hr-ff-rtg">Rtg 51</span><span class="hr-ff-jockey">J Moreira</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">CLOUD NINE</span><span class="hr-ff-rtg">Rtg 53</span><span class="hr-ff-jockey">Z Purton</span><span class="hr-ff-trainer">M Newnham</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">CROSSBORDERDUDE</span><span class="hr-ff-rtg">Rtg 53</span><span class="hr-ff-jockey">K Teetan</span><span class="hr-ff-trainer">J Size</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">DRAGON FOUR SEAS</span><span class="hr-ff-rtg">Rtg 55</span><span class="hr-ff-jockey">H Y Yuen (-7)</span><span class="hr-ff-trainer">J Richards</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">THE PERFECT MATCH</span><span class="hr-ff-rtg">Rtg 53</span><span class="hr-ff-jockey">C L Chau (-2)</span><span class="hr-ff-trainer">C S Shum</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">HAPPY BRETHREN</span><span class="hr-ff-rtg">Rtg 41</span><span class="hr-ff-jockey">L Hewitson</span><span class="hr-ff-trainer">K W Lui</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">BULLISH NOVA</span><span class="hr-ff-rtg">Rtg 45</span><span class="hr-ff-jockey">H Doyle</span><span class="hr-ff-trainer">A S Cruz</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">FORZA LEADER</span><span class="hr-ff-rtg">Rtg 45</span><span class="hr-ff-jockey">A Badel</span><span class="hr-ff-trainer">Y S Tsui</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">BEAUTY SHOW</span><span class="hr-ff-rtg">Rtg 51</span><span class="hr-ff-jockey">A Atzeni</span><span class="hr-ff-trainer">F C Lor</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">MASTER PHOENIX</span><span class="hr-ff-rtg">Rtg 47</span><span class="hr-ff-jockey">L Ferraris</span><span class="hr-ff-trainer">D Eustace</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 7</span>
+        <span class="hr-bd-race-name">LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 3RD LEG</span>
+        <span class="hr-bd-race-meta">Class 3 &middot; 1650M Turf &middot; Going: Good &middot; Rating: 80-60</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">SOLID WIN</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 78</span>
+            <span class="hr-bd-chip">Draw 2</span>
+            <span class="hr-bd-chip">Z Purton</span>
+          </span>
+          <div class="hr-bd-thesis">SOLID WIN leads the ratings and draws two under Purton, with a win two starts ago supporting the latest fifth.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">The top rating, recent win and inside 1650M draw reinforce each other, despite mixed older form.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">LOCH TAY</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 77</span>
+            <span class="hr-bd-chip">Draw 10</span>
+            <span class="hr-bd-chip">R Moore</span>
+          </span>
+          <div class="hr-bd-thesis">LOCH TAY sits one point below the topweight and has two recent fourths, but the latest seventh and stall ten weaken the ratings case.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 2/5</span> &middot; <span class="hr-bd-conf-why">The high mark has some support from earlier fourths, while the latest result and wide draw limit conviction.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">THRIVING BROTHERS</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 74</span>
+            <span class="hr-bd-chip">Draw 11</span>
+            <span class="hr-bd-chip">C Y Ho</span>
+          </span>
+          <div class="hr-bd-thesis">THRIVING BROTHERS arrives after a win with another victory in the supplied sequence, but a seven-point rise and stall eleven increase the demands.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">The latest win supports inclusion, although alternating strong and poor finishes combine with a wide draw.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">POWER OF VITAM</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 71</span>
+            <span class="hr-bd-chip">Draw 3</span>
+            <span class="hr-bd-chip">J McDonald</span>
+          </span>
+          <div class="hr-bd-thesis">POWER OF VITAM comes off a second and draws three under McDonald, offering a more economical starting position than the two highest-rated wide runners.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">The latest placing and inside draw provide concrete support, but earlier fifth and seventh finishes limit confidence.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">ALL ROUND WINNER</span><span class="hr-ff-rtg">Rtg 65</span><span class="hr-ff-jockey">C Lemaire</span><span class="hr-ff-trainer">D A Hayes</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">SOLID WIN</span><span class="hr-ff-rtg">Rtg 78</span><span class="hr-ff-jockey">Z Purton</span><span class="hr-ff-trainer">P F Yiu</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">POWER OF VITAM</span><span class="hr-ff-rtg">Rtg 71</span><span class="hr-ff-jockey">J McDonald</span><span class="hr-ff-trainer">D J Hall</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">WINDLORD</span><span class="hr-ff-rtg">Rtg 72</span><span class="hr-ff-jockey">W Buick</span><span class="hr-ff-trainer">A S Cruz</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">EMBRACES</span><span class="hr-ff-rtg">Rtg 63</span><span class="hr-ff-jockey">S Osborne</span><span class="hr-ff-trainer">W K Mo</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">DO YOUR PART</span><span class="hr-ff-rtg">Rtg 71</span><span class="hr-ff-jockey">C L Chau</span><span class="hr-ff-trainer">K W Lui</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">AUDACIOUS PURSUIT</span><span class="hr-ff-rtg">Rtg 69</span><span class="hr-ff-jockey">D B McMonagle</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">FLOW WATER FLOW</span><span class="hr-ff-rtg">Rtg 69</span><span class="hr-ff-jockey">J Moreira</span><span class="hr-ff-trainer">J Size</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">TURIN CHAMPIONS</span><span class="hr-ff-rtg">Rtg 62</span><span class="hr-ff-jockey">R King</span><span class="hr-ff-trainer">D A Hayes</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">LOCH TAY</span><span class="hr-ff-rtg">Rtg 77</span><span class="hr-ff-jockey">R Moore</span><span class="hr-ff-trainer">D Eustace</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">THRIVING BROTHERS</span><span class="hr-ff-rtg">Rtg 74</span><span class="hr-ff-jockey">C Y Ho</span><span class="hr-ff-trainer">C H Yip</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">VIOLET STAR</span><span class="hr-ff-rtg">Rtg 66</span><span class="hr-ff-jockey">M Barzalona</span><span class="hr-ff-trainer">D J Whyte</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 8</span>
+        <span class="hr-bd-race-name">LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 4TH LEG</span>
+        <span class="hr-bd-race-meta">Class 3 &middot; 1200M Turf &middot; Going: Good &middot; Rating: 80-60</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">ON THE WAY</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 80</span>
+            <span class="hr-bd-chip">Draw 8</span>
+            <span class="hr-bd-chip">W Buick</span>
+          </span>
+          <div class="hr-bd-thesis">ON THE WAY heads the ratings and won two starts ago, but two eighths around that win leave a volatile three-run profile from stall eight.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 2/5</span> &middot; <span class="hr-bd-conf-why">The highest rating and recent win justify inclusion, but two poor finishes in three starts weaken reliability.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">PERFECT GENERAL</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 77</span>
+            <span class="hr-bd-chip">Draw 9</span>
+            <span class="hr-bd-chip">D B McMonagle</span>
+          </span>
+          <div class="hr-bd-thesis">PERFECT GENERAL brings a latest second at the second-highest rating, with a seven-day turnaround and stall nine adding qualifications.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">Second following fourth provides recent support, although the wide draw and quick return temper confidence.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">LEADING AGILITY</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 76</span>
+            <span class="hr-bd-chip">Draw 12</span>
+            <span class="hr-bd-chip">R Moore</span>
+          </span>
+          <div class="hr-bd-thesis">LEADING AGILITY has four wins and two placings from six starts, but Moore faces stall twelve after a seven-point rise.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">The strongest sustained form in the field supports confidence, while the wide gate and higher mark prevent a maximum score.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">DANICA'S CHOICE</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 73</span>
+            <span class="hr-bd-chip">Draw 4</span>
+            <span class="hr-bd-chip">S Osborne</span>
+          </span>
+          <div class="hr-bd-thesis">DANICA'S CHOICE draws inside all three selections and carries seven pounds less than the topweight after five consecutive top-two finishes.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">Repeated wins and seconds combine with stall four and a lighter weight to support the lower-rated case.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">SAVVY BRILLIANT</span><span class="hr-ff-rtg">Rtg 70</span><span class="hr-ff-jockey">C Lemaire</span><span class="hr-ff-trainer">F C Lor</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">TYCOON RESOURCES</span><span class="hr-ff-rtg">Rtg 76</span><span class="hr-ff-jockey">Z Purton</span><span class="hr-ff-trainer">A S Cruz</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">NEW POWER</span><span class="hr-ff-rtg">Rtg 61</span><span class="hr-ff-jockey">R King</span><span class="hr-ff-trainer">C W Chang</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">DANICA'S CHOICE</span><span class="hr-ff-rtg">Rtg 73</span><span class="hr-ff-jockey">S Osborne</span><span class="hr-ff-trainer">K L Man</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">THE HEIR</span><span class="hr-ff-rtg">Rtg 75</span><span class="hr-ff-jockey">J Moreira</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">BROWNNEEDSFURTHER</span><span class="hr-ff-rtg">Rtg 66</span><span class="hr-ff-jockey">M Barzalona</span><span class="hr-ff-trainer">D J Hall</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">STORMING DRAGON</span><span class="hr-ff-rtg">Rtg 68</span><span class="hr-ff-jockey">C L Chau</span><span class="hr-ff-trainer">J Richards</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">ON THE WAY</span><span class="hr-ff-rtg">Rtg 80</span><span class="hr-ff-jockey">W Buick</span><span class="hr-ff-trainer">Y S Tsui</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">PERFECT GENERAL</span><span class="hr-ff-rtg">Rtg 77</span><span class="hr-ff-jockey">D B McMonagle</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">AMAZING KID</span><span class="hr-ff-rtg">Rtg 72</span><span class="hr-ff-jockey">C Y Ho</span><span class="hr-ff-trainer">J Size</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">GIANT BALLON</span><span class="hr-ff-rtg">Rtg 76</span><span class="hr-ff-jockey">J McDonald</span><span class="hr-ff-trainer">D J Whyte</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">LEADING AGILITY</span><span class="hr-ff-rtg">Rtg 76</span><span class="hr-ff-jockey">R Moore</span><span class="hr-ff-trainer">C S Shum</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <div class="hr-bd-race">
+      <div class="hr-bd-race-header">
+        <span class="hr-bd-race-no">Race 9</span>
+        <span class="hr-bd-race-name">WONG NAI CHUNG HANDICAP</span>
+        <span class="hr-bd-race-meta">Class 2 &middot; 1800M Turf &middot; Going: Good &middot; Rating: 100-80</span>
+      </div>
+      
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">1</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">SOLEIL FIGHTER</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 99</span>
+            <span class="hr-bd-chip">Draw 4</span>
+            <span class="hr-bd-chip">R Moore</span>
+          </span>
+          <div class="hr-bd-thesis">SOLEIL FIGHTER holds a nine-point ratings advantage and draws four under Moore, but consecutive sevenths make the topweight's form support modest.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 2/5</span> &middot; <span class="hr-bd-conf-why">The clear ratings lead and useful draw support inclusion, but five consecutive unplaced finishes restrict confidence.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">2</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">LE ZONDA</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 90</span>
+            <span class="hr-bd-chip">Draw 1</span>
+            <span class="hr-bd-chip">C Y Ho</span>
+          </span>
+          <div class="hr-bd-thesis">LE ZONDA draws the rail and carries nine pounds less than SOLEIL FIGHTER, with three consecutive wins preceding the latest two fifths.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">The second-highest rating, inside draw and substantial earlier winning sequence support the case despite two unplaced runs.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-contender">
+        <div class="hr-bd-rank">3</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">POPE CODY</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 84</span>
+            <span class="hr-bd-chip">Draw 3</span>
+            <span class="hr-bd-chip">A Badel</span>
+          </span>
+          <div class="hr-bd-thesis">POPE CODY combines a latest win with stall three and a 15-pound concession from the topweight, although the handicapper has added six points.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 4/5</span> &middot; <span class="hr-bd-conf-why">A win following third and fourth reinforces the inside draw and low weight, with the rating rise the main qualification.</span></div>
+        </div>
+      </div>
+      <div class="hr-bd-runner hr-bd-dark">
+        <div class="hr-bd-rank hr-bd-dark-label">Dark</div>
+        <div class="hr-bd-horse">
+          <span class="hr-bd-name">LUCKY SAM GOR</span>
+          <span class="hr-bd-chips">
+            <span class="hr-bd-chip">Rtg 84</span>
+            <span class="hr-bd-chip">Draw 8</span>
+            <span class="hr-bd-chip">C L Chau (-2)</span>
+          </span>
+          <div class="hr-bd-thesis">LUCKY SAM GOR follows a win with a second and receives Chau's two-pound claim on a listed 120 pounds, adding a weight edge despite stall eight.</div>
+          <div class="hr-bd-conf"><span class="hr-bd-conf-rating">Confidence 3/5</span> &middot; <span class="hr-bd-conf-why">Consecutive top-two finishes and the claim support the case, while the wider draw makes it less straightforward.</span></div>
+        </div>
+      </div>
+      <details class="hr-bd-fullfield">
+        <summary>Full field &middot; 12 runners</summary>
+        <ol class="hr-bd-fullfield-list">
+          <li><span class="hr-ff-draw">1</span><span class="hr-ff-name">LE ZONDA</span><span class="hr-ff-rtg">Rtg 90</span><span class="hr-ff-jockey">C Y Ho</span><span class="hr-ff-trainer">P C Ng</span></li>
+          <li><span class="hr-ff-draw">2</span><span class="hr-ff-name">FORTUNATE SON</span><span class="hr-ff-rtg">Rtg 80</span><span class="hr-ff-jockey">H Bentley</span><span class="hr-ff-trainer">W K Mo</span></li>
+          <li><span class="hr-ff-draw">3</span><span class="hr-ff-name">POPE CODY</span><span class="hr-ff-rtg">Rtg 84</span><span class="hr-ff-jockey">A Badel</span><span class="hr-ff-trainer">Y S Tsui</span></li>
+          <li><span class="hr-ff-draw">4</span><span class="hr-ff-name">SOLEIL FIGHTER</span><span class="hr-ff-rtg">Rtg 99</span><span class="hr-ff-jockey">R Moore</span><span class="hr-ff-trainer">D A Hayes</span></li>
+          <li><span class="hr-ff-draw">5</span><span class="hr-ff-name">CALIFORNIATOTALITY</span><span class="hr-ff-rtg">Rtg 82</span><span class="hr-ff-jockey">H Doyle</span><span class="hr-ff-trainer">A S Cruz</span></li>
+          <li><span class="hr-ff-draw">6</span><span class="hr-ff-name">DAZZLING FIT</span><span class="hr-ff-rtg">Rtg 81</span><span class="hr-ff-jockey">K Teetan</span><span class="hr-ff-trainer">D Eustace</span></li>
+          <li><span class="hr-ff-draw">7</span><span class="hr-ff-name">PROVIDENCE</span><span class="hr-ff-rtg">Rtg 83</span><span class="hr-ff-jockey">K C Leung</span><span class="hr-ff-trainer">J Cummings</span></li>
+          <li><span class="hr-ff-draw">8</span><span class="hr-ff-name">LUCKY SAM GOR</span><span class="hr-ff-rtg">Rtg 84</span><span class="hr-ff-jockey">C L Chau (-2)</span><span class="hr-ff-trainer">M Newnham</span></li>
+          <li><span class="hr-ff-draw">9</span><span class="hr-ff-name">AWESOME FLUKE</span><span class="hr-ff-rtg">Rtg 82</span><span class="hr-ff-jockey">A Atzeni</span><span class="hr-ff-trainer">P F Yiu</span></li>
+          <li><span class="hr-ff-draw">10</span><span class="hr-ff-name">INSPIRED LEGEND</span><span class="hr-ff-rtg">Rtg 80</span><span class="hr-ff-jockey">M Chadwick</span><span class="hr-ff-trainer">C Fownes</span></li>
+          <li><span class="hr-ff-draw">11</span><span class="hr-ff-name">KINGSFIELD</span><span class="hr-ff-rtg">Rtg 81</span><span class="hr-ff-jockey">M F Poon</span><span class="hr-ff-trainer">C S Shum</span></li>
+          <li><span class="hr-ff-draw">12</span><span class="hr-ff-name">NAUTICAL FORCE</span><span class="hr-ff-rtg">Rtg 82</span><span class="hr-ff-jockey">M L Yeung</span><span class="hr-ff-trainer">J Size</span></li>
+        </ol>
+      </details>
+    </div>
+</div>
+  </div>
+  </div>
+  
+  <div class="hr-footer-note">THE WANG REPORT &middot; THE HKJC READ</div>
+</div>
+
+<div class="ai-colophon">The Wang Report uses OpenAI models through Codex under human editorial oversight. See our <a href="editorial-standards">Editorial Standards</a>.</div><style>
+.sf{border-top:1px solid #E3DDD2;margin-top:28px;background:#F4F2EE;font-family:Arial,sans-serif}
+.sf-in{max-width:1080px;margin:0 auto;padding:22px 16px 36px}
+.sf-mark{font:900 20px/1 'Playfair Display',Georgia,serif;color:#0B1F3A;text-decoration:none}
+.sf-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px 20px;margin:16px 0}
+.sf-col h5{font:700 12px Arial,sans-serif;color:#0B1F3A;margin:0 0 6px}
+.sf-col a{display:block;font:13px/1.9 Arial,sans-serif;color:#5A6470;text-decoration:none}
+.sf-col a:hover{color:#0B1F3A;text-decoration:underline}
+.sf-copy{font:12px Arial,sans-serif;color:#5A6470;border-top:1px solid #E3DDD2;padding-top:12px}
+</style>
+
+
+</html>
+<footer class="reader-links"><a href="/how-its-made">How it is made</a> · <a href="/masthead">The correspondents</a><details><summary>Elsewhere in The Wang Report</summary><nav aria-label="More reading"><a href="/issue/">View back issues</a><a href="/edition/">Edition archive</a><a href="/search">Search articles</a><a href="/edition/latest">Latest edition</a><a href="/weekly-journal/">Weekly Journal</a><a href="/cyber-brief/">The Monthly</a><a href="/listen">Listen</a><a href="/dads">Dads</a><a href="/flashpoints">Flashpoints</a><a href="/wire">Wire</a><a href="/ai-models">AI models</a><a href="/cve/">CVE intel</a><a href="/stocks">Stocks</a><a href="/hkjc-read">HKJC</a><a href="/hk-adults-calendar/">Calendars</a><a href="/board">Everything (the full Board)</a><a href="/masthead">The masthead</a><a href="/group-chat">Group Chat</a><a href="/how-its-made">How it&#39;s made</a><a href="/editorial-standards">Editorial standards</a><a href="/corrections">Corrections</a><a href="/about">About</a><a href="/subscribe">Subscribe</a><a href="/feed.xml">RSS</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></nav><nav aria-label="Desk archives"><a href="/desk/hk">Hong Kong</a><a href="/desk/cyber">Cyber</a><a href="/desk/world">World</a><a href="/desk/finance">Finance</a><a href="/desk/ai">AI</a><a href="/desk/sports">Sports</a><a href="/desk/life">Life</a></nav></details></footer></body></html>

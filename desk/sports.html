@@ -209,6 +209,527 @@ a{color:inherit;text-decoration:none}
 .sf-col a:hover{color:#0B1F3A;text-decoration:underline}
 .sf-copy{font:12px Arial,sans-serif;color:#5A6470;border-top:1px solid #E3DDD2;padding-top:12px}
 .story-byline{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font:11px/1.45 Arial,sans-serif;color:#515968}.byline-profile{display:inline-flex;align-items:center;gap:6px;min-width:0}.byline-profile img.journalist-face{display:block;flex:none;width:28px;height:28px;border-radius:50%;object-fit:cover}.byline-profile:focus-visible{outline:2px solid #B0241E;outline-offset:3px}.selected-by{flex-wrap:wrap}.selected-by>time{font-size:11px}.who .story-byline{font-size:11px}.earlier-story{flex:0 0 260px;min-width:0}.earlier-story>time{font:11px Arial,sans-serif}.chart-story>a{display:flex;gap:10px;align-items:flex-start}.chart-story{flex-wrap:wrap}
+/* board card styles */
+
+.bd-wrap{width:100%;max-width:var(--wr-page);margin:0 auto;padding:0 12px 48px;min-width:0}
+.bd-grid>*,.bd-list li>*,.bd-read>*,.bd-h>*{min-width:0}
+.bd-list li a{overflow-wrap:anywhere}
+.bd-desk{scroll-margin-top:92px}
+#top.bd-wrap{padding-bottom:0}
+.bd-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:10px 0 6px}
+.bd-title{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:30px;letter-spacing:.02em;color:var(--wr-ink)}
+.bd-title a{color:inherit;text-decoration:none}
+.bd-when{font-family:Arial,sans-serif;font-size:12.5px;color:var(--wr-slate)}
+.bd-strip{display:flex;gap:8px;overflow-x:auto;padding:8px 0 10px;border-top:2px solid var(--wr-ink);border-bottom:1px solid var(--wr-rule);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.bd-strip::-webkit-scrollbar{display:none}
+.bd-chip{flex:0 0 auto;min-width:118px;background:var(--wr-panel);border:1px solid var(--wr-rule);border-radius:6px;padding:6px 10px;text-decoration:none;color:var(--wr-ink)}
+.bd-chip .l{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.06em;color:var(--wr-slate)}
+.bd-chip .v{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:20px;line-height:1.1}
+.bd-chip .s{font-family:Arial,sans-serif;font-size:12.5px;color:var(--wr-slate);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:180px}
+.bd-grid{display:grid;grid-template-columns:2fr 1fr;gap:22px;margin-top:14px}
+@media(max-width:820px){.bd-grid{grid-template-columns:1fr}}
+.bd-h{font-family:Arial,sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:none;color:var(--wr-ink);border-bottom:1px solid var(--wr-ink);padding-bottom:4px;margin:18px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+.bd-h span{font-weight:400;color:var(--wr-slate);letter-spacing:0}
+.bd-h a{color:var(--wr-slate);text-decoration:none;font-weight:400;letter-spacing:0}
+.bd-desk{margin-bottom:14px}
+.bd-desk-h{display:flex;align-items:baseline;gap:8px;margin:10px 0 4px}
+.bd-desk-h a{font-family:Arial,sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-decoration:none}
+.bd-read{font-family:'Spectral',Georgia,serif;font-size:16px;line-height:1.35;margin:0 0 6px;padding-left:10px;border-left:3px solid var(--wr-rule)}
+.bd-read a{color:var(--wr-ink);text-decoration:none}
+.bd-read .who{font-family:Arial,sans-serif;font-size:12.5px;color:var(--wr-slate)}
+.bd-list{list-style:none;margin:0;padding:0}
+.bd-list li{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:baseline;padding:3px 0;border-bottom:1px dotted var(--wr-rule);font-family:'Spectral',Georgia,serif;font-size:16px;line-height:1.3}
+.bd-list li a{color:var(--wr-ink);text-decoration:none}
+.bd-list li a:hover{text-decoration:underline}
+.bd-list li.hot a{font-weight:600}
+.bd-list li.hot a::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--wr-seal);margin-right:6px;vertical-align:1px}
+.bd-list .m{font-family:Arial,sans-serif;font-size:12.5px;color:var(--wr-slate);white-space:nowrap}
+details.bd-more summary{font-family:Arial,sans-serif;font-size:12.5px;color:var(--wr-slate);cursor:pointer;padding:4px 0;list-style:none}
+details.bd-more summary::-webkit-details-marker{display:none}
+.bd-oth{list-style:none;margin:0;padding:0}
+.bd-oth li{padding:5px 0;border-bottom:1px dotted var(--wr-rule);font-family:'Spectral',Georgia,serif;font-size:14.5px;line-height:1.3}
+.bd-oth .o{font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--wr-slate);display:block}
+.bd-oth a{color:var(--wr-ink);text-decoration:none}
+.bd-oth .tag{font-family:Arial,sans-serif;font-size:11px;color:var(--wr-seal);margin-left:6px}
+.bd-oth .tag.on{color:var(--wr-slate)}
+.bd-worth{list-style:none;margin:0;padding:0}
+.bd-worth li{padding:7px 0;border-bottom:1px solid var(--wr-rule)}
+.bd-worth a{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:16px;line-height:1.25;color:var(--wr-ink);text-decoration:none}
+.bd-worth .d{font-family:'Spectral',Georgia,serif;font-size:14.5px;color:var(--wr-ink);margin:2px 0 0}
+.bd-worth .who{font-family:Arial,sans-serif;font-size:12.5px;color:var(--wr-slate)}
+.bd-card{background:var(--wr-panel);border:1px solid var(--wr-rule);border-radius:6px;padding:8px 10px;margin-bottom:10px}
+.bd-card h4{margin:0 0 4px;font-family:Arial,sans-serif;font-size:12.5px;letter-spacing:.08em}
+.bd-card h4 a{color:var(--wr-ink);text-decoration:none}
+.bd-card ul{list-style:none;margin:0;padding:0}
+.bd-card li{font-family:'Spectral',Georgia,serif;font-size:14.5px;line-height:1.3;padding:3px 0;border-top:1px dotted var(--wr-rule)}
+.bd-card li a{color:var(--wr-ink);text-decoration:none}
+.bd-card .s{display:block;font-family:Arial,sans-serif;font-size:11px;color:var(--wr-slate)}
+.bd-catch{font-family:'Spectral',Georgia,serif;font-size:14.5px}
+.bd-catch a{color:var(--wr-ink)}
+.bd-catch .who{font-family:Arial,sans-serif;font-size:12.5px;color:var(--wr-slate)}
+.bd-quiet{font-family:Arial,sans-serif;font-size:12.5px;color:var(--wr-slate)}
+details.bd-read{display:block}
+.bd-read .art{width:132px;height:69px;object-fit:cover;flex:0 0 132px;margin-left:auto;border:1px solid var(--wr-rule)}
+details[open].bd-read .art{display:none}
+.bd-read .art-full{width:100%;height:auto;display:block;margin:6px 0 10px;border:1px solid var(--wr-rule)}
+@media(max-width:600px){.bd-read .art{width:92px;height:48px;flex-basis:92px}}
+.bd-read .face{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 34px;border:1px solid var(--wr-rule)}
+.bd-list li.has-th{grid-template-columns:auto 1fr auto}
+.bd-list .th{width:56px;height:40px;object-fit:cover;border-radius:3px;border:1px solid var(--wr-rule);align-self:center}
+.bd-list li a:visited,.bd-list li.read a,.bd-oth a:visited,.bd-worth a:visited{color:var(--wr-slate)}
+.bd-list li.read a::before{background:var(--wr-rule)}
+.bd-list li.new .m::before{content:'new';font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--wr-seal);border-radius:3px;padding:1px 4px;margin-right:6px;vertical-align:1px}
+.bd-when b{font-weight:400;color:var(--wr-ink)}
+.bd-desk{background:color-mix(in srgb,var(--hue) 5%,transparent);border-left:3px solid color-mix(in srgb,var(--hue) 45%,transparent);border-radius:0 6px 6px 0;padding:4px 10px 6px}
+.bd-desk .bd-list li{border-bottom-color:color-mix(in srgb,var(--hue) 18%,transparent)}
+details.bd-read .teaser{display:block;color:var(--wr-ink);font-size:14.5px;margin-top:3px}
+details.bd-read .teaser b,.bd-worth .rm{font-family:Arial,sans-serif;font-size:12.5px;font-weight:700;color:var(--hue,var(--wr-seal));white-space:nowrap}
+details[open] .teaser,.bd-worth details[open] .rm{display:none}
+.less{font:12px Arial,sans-serif;color:var(--wr-slate);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+.bd-oc{margin:0 0 8px;padding:2px 8px 4px;background:color-mix(in srgb,var(--hue) 4%,transparent);border-left:3px solid color-mix(in srgb,var(--hue) 40%,transparent);border-radius:0 6px 6px 0}
+.cy-panel{--desk-accent:var(--desk-cyber);grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.cy-panel .fp-n{color:var(--desk-cyber)}
+.cy-row .fp-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cy-row .cy-prod{grid-column:2/-1;font:400 12.5px/1.3 Arial,sans-serif;color:var(--wr-slate);white-space:normal;overflow-wrap:anywhere;margin-top:-3px;padding-bottom:2px}
+.cy-key{font:10px Arial,sans-serif;color:var(--wr-slate);padding-top:4px}.cy-key a{color:var(--wr-slate)}
+.cy-inc{display:block;padding:4px 0;border-top:1px dotted var(--wr-rule);font:13px/1.3 'Spectral',Georgia,serif;color:var(--wr-ink);text-decoration:none}
+.cy-inc span{font:11px Arial,sans-serif;color:var(--wr-slate)}
+.fp-legend a{color:var(--wr-slate)}
+.gct{display:block;text-decoration:none;color:var(--wr-ink);font:14px/1.4 'Spectral',Georgia,serif;padding:7px 0;border-bottom:1px solid var(--wr-rule)}
+.gct b{font:700 12.5px Arial,sans-serif;margin-right:4px}
+.gct-l{font:700 11px Arial,sans-serif;letter-spacing:.06em;color:#fff;background:var(--wr-ink);padding:2px 6px;margin-right:8px;clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
+.ged .gct-l{background:var(--wr-seal)}
+.gct-more{font:11px Arial,sans-serif;color:var(--wr-slate);white-space:nowrap}
+.reg{color:var(--desk-finance);font-weight:700}
+.sc-strip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 0 8px;margin:4px 0 6px;-webkit-overflow-scrolling:touch}
+.sc-strip::-webkit-scrollbar{display:none}
+.sc-card{flex:0 0 150px;background:var(--wr-bone);border:1px solid color-mix(in srgb,var(--hue) 25%,transparent);border-top:3px solid var(--hue);padding:6px 8px;font:12px/1.45 Arial,sans-serif;color:var(--wr-ink)}
+.sc-card.live{border-top-color:var(--wr-seal)}
+.sc-h{font:700 14.5px 'Spectral',Georgia,serif;display:flex;flex-wrap:wrap;gap:4px;align-items:baseline;margin-bottom:2px}
+.sc-lg{font:10px Arial,sans-serif;color:var(--wr-slate);margin-left:auto}
+.sc-po{font:700 11px Arial,sans-serif;color:#fff;background:var(--hue);padding:1px 4px}
+.sc-last b{display:inline-block;width:14px;font-weight:700}.sc-last .rW{color:var(--desk-finance)}.sc-last .rL{color:var(--wr-seal)}
+.sc-next span,.sc-live span{color:var(--wr-slate)}.sc-live{color:var(--wr-seal);font-weight:700}
+.sc-last b.pnl{width:auto;margin-right:4px}
+.sc-rk{font:700 11px Arial,sans-serif;color:var(--wr-slate);margin-right:3px}
+.sc-list{margin:2px 0 4px}
+.sc-row{display:flex;gap:8px;justify-content:space-between;align-items:baseline;padding:6px 0;border-top:1px dotted var(--wr-rule);font:12px/1.4 Arial,sans-serif;color:var(--wr-ink)}
+.sc-t{white-space:nowrap}.sc-more{display:block;padding:6px 0 2px;border-top:1px dotted var(--wr-rule);font:12px Arial,sans-serif;color:var(--desk-sports);text-decoration:none}
+.sc-row.live{background:color-mix(in srgb,var(--wr-seal) 5%,transparent)}
+.sc-rn{flex:0 0 34%;min-width:0}.sc-rn b{font:700 15px 'Spectral',Georgia,serif}.sc-rn>span:last-child{display:block;font:11px Arial,sans-serif;color:var(--wr-slate)}
+.sc-rr{flex:1;min-width:0;text-align:right}.sc-rr>span{display:block}
+.sc-rr .sc-last b{display:inline-block;width:14px;font-weight:700}.sc-rr .rW{color:var(--desk-finance)}.sc-rr .rL{color:var(--wr-seal)}
+.sc-q{color:var(--wr-slate)}
+a.sc-card{text-decoration:none}
+.ai-panel{--desk-accent:var(--desk-ai);grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.ai-b,.ai-m{display:block;padding:4px 0;border-top:1px dotted var(--wr-rule);text-decoration:none;color:var(--wr-ink)}
+.ai-term{font:700 16px 'Spectral',Georgia,serif;margin-right:6px}
+.ai-k{font:700 11px Arial,sans-serif;color:var(--desk-ai);border:1px solid color-mix(in srgb,var(--desk-ai) 35%,transparent);padding:0 3px;margin-right:3px}
+.ai-s{display:block;font:12px Arial,sans-serif;color:var(--wr-slate);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ai-m b{font:600 14.5px 'Spectral',Georgia,serif}.ai-m span{display:block;font:11px Arial,sans-serif;color:var(--wr-slate)}
+@media(max-width:640px){.ai-panel{grid-template-columns:minmax(0,1fr)}}
+.fp-legend span{white-space:normal}
+.ai-s2{display:block;font:15px/1.35 'Spectral',Georgia,serif;color:var(--wr-ink)}
+.ai-more .ai-ix{display:inline}.ai-more summary{padding-top:6px}
+.ai-bar{display:block;padding:5px 0;border-top:1px dotted var(--wr-rule);text-decoration:none;color:var(--wr-ink)}
+.ai-bn{display:block}.ai-bn b{font:600 14.5px 'Spectral',Georgia,serif;margin-right:6px}.ai-bn>span:last-child{display:block;font:11px Arial,sans-serif;color:var(--wr-slate)}
+.ai-ix{font:700 10.5px Arial,sans-serif;color:var(--desk-ai);border:1px solid color-mix(in srgb,var(--desk-ai) 35%,transparent);padding:0 3px;vertical-align:2px}
+.ai-bt{display:flex;align-items:center;gap:6px;margin-top:3px}.ai-bt i{display:block;height:9px;background:var(--desk-ai);opacity:.75;border-radius:0 2px 2px 0}.ai-bt em{font:normal 11px Arial,sans-serif;color:var(--wr-slate);white-space:nowrap}
+.ai-w{display:block;font:12px Arial,sans-serif;color:var(--wr-slate);margin-top:2px}
+details.cp-wrap summary{font:11px Arial,sans-serif;color:var(--desk-ai);cursor:pointer;padding:2px 0 6px}
+.cp-panel{margin:6px 0 8px;background:var(--wr-bone);border:1px solid color-mix(in srgb,var(--hue) 20%,transparent);border-radius:6px;padding:8px}
+.cp-row{display:block;padding:4px 0;border-top:1px dotted var(--wr-rule);text-decoration:none;color:var(--wr-ink)}
+.cp-t{font:14px/1.3 'Spectral',Georgia,serif;margin-right:6px}
+.cp-fig{font:700 12.5px Arial,sans-serif;color:var(--desk-ai);border-bottom:2px solid color-mix(in srgb,var(--desk-ai) 35%,transparent);margin-right:6px;white-space:nowrap}
+.cp-ctx{font:12px/1.45 'Spectral',Georgia,serif;color:var(--wr-slate);border-top:1px solid var(--wr-rule);margin-top:4px;padding-top:6px}.cp-ctx a{color:var(--desk-ai)}
+.cp-m{display:block;font:11px Arial,sans-serif;color:var(--wr-slate)}
+.bd-list .also{color:var(--wr-slate);font-style:italic}
+.fp-panel{--desk-accent:var(--desk-geopolitical);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px;margin:6px 0 8px;background:var(--wr-bone);border:1px solid color-mix(in srgb,var(--hue) 20%,transparent);border-radius:6px;padding:8px}
+@media(max-width:640px){.fp-panel{grid-template-columns:1fr}}
+.fp-map svg{width:100%;height:auto;max-height:190px;display:block}
+.fp-legend{display:flex;justify-content:space-between;font:10px Arial,sans-serif;color:var(--wr-slate);margin-bottom:3px}
+.fp-row{display:grid;grid-template-columns:16px minmax(0,1fr) auto 22px;gap:6px;align-items:center;padding:3px 0;border-top:1px dotted var(--wr-rule);text-decoration:none;color:var(--wr-ink)}
+.fp-n{font:700 11px Arial,sans-serif;color:var(--desk-geopolitical)}
+.fp-name{font:600 14.5px 'Spectral',Georgia,serif;line-height:1.2;overflow:hidden}
+.fp-wrap .fp-last{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.fp-sum-row .fp-sum{grid-column:2/-1;font:400 12.5px/1.35 Arial,sans-serif;color:var(--wr-slate);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:-2px;padding-bottom:3px}
+.fp-last{display:block;font:400 12.5px Arial,sans-serif;color:var(--wr-slate);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fp-cells{display:grid;grid-template-columns:repeat(14,7px);gap:2px}
+.fp-cells i{width:7px;height:14px;border-radius:1px;display:block}
+.fp-tot{font:700 12.5px Arial,sans-serif;text-align:right}
+.bd-oc-h{font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--hue);padding-top:4px}
+details.bd-read summary{display:flex;gap:8px;align-items:flex-start;cursor:pointer;list-style:none}
+details.bd-read summary::-webkit-details-marker{display:none}
+details.bd-read .t{color:var(--wr-ink)}
+
+details.bd-read .body{margin:6px 0 4px 42px;font-family:'Spectral',Georgia,serif;font-size:16px;line-height:1.5}
+details.bd-read .body p{margin:0 0 8px}details.bd-read .body .dek{font-style:italic;color:var(--wr-slate)}
+.open{font-family:Arial,sans-serif;font-size:12.5px}.open a{color:var(--wr-seal);text-decoration:none}
+.bd-list li.has-x{grid-template-columns:1fr auto}.bd-list li.has-th.has-x{grid-template-columns:auto 1fr auto}
+.bd-list .x{font:700 12.5px/1 Arial,sans-serif;color:var(--wr-slate);background:none;border:1px solid var(--wr-rule);border-radius:3px;width:18px;height:18px;margin-left:6px;cursor:pointer;vertical-align:1px;padding:0}
+.bd-list .snip{grid-column:1/-1;font-family:'Spectral',Georgia,serif;font-size:14.5px;line-height:1.45;color:var(--wr-ink);background:var(--wr-panel);border-left:3px solid var(--wr-rule);padding:6px 10px;margin:4px 0 2px}
+.bd-list .snip a{color:var(--wr-seal);font-family:Arial,sans-serif;font-size:12.5px}
+/* Type scale 2026-09-28 (Harry: one size system for the whole page, not just the lists):
+   labels 11px, meta 12.5px, card rows 14.5px, reading text 16px (17px on phones), take titles 18px.
+   Readability pass 2026-09-28 (Harry: "font small, everything dense, not using the spacing well").
+   Bigger type everywhere; on phones the source/time line drops under the headline so
+   headlines use the full width instead of wrapping in a narrow column. */
+.bd-list li{font-size:16px;line-height:1.38;padding:6px 0}
+.bd-list .m{font-size:12.5px}
+details.bd-read .teaser{font-size:16px;line-height:1.45}
+.gct{font-size:16px}
+details.bd-read .t{font-size:18px;line-height:1.3}
+@media(max-width:600px){
+  .bd-list li,.bd-list li.has-x,.bd-list li.has-th,.bd-list li.has-th.has-x{display:block;padding:8px 0;font-size:17px}
+  .bd-list .th{float:right;width:76px;height:52px;margin:2px 0 4px 10px}
+  .bd-list .m{display:block;margin-top:3px;white-space:normal}
+  .bd-list .snip{clear:both}
+  details.bd-read summary{flex-wrap:wrap}
+  details.bd-read summary>span{flex:1 1 0}
+  .bd-read .art{order:-1;width:100%;height:150px;flex-basis:100%;margin:0 0 10px}
+  details.bd-read .teaser{font-size:16px}
+}
+.bd-worth details summary{cursor:pointer;list-style:none}.bd-worth details summary::-webkit-details-marker{display:none}
+.bd-worth .t{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:16px;line-height:1.25;color:var(--wr-ink)}
+
+.bd-worth .body{font-family:'Spectral',Georgia,serif;font-size:14.5px;line-height:1.5;margin-top:6px}.bd-worth .body p{margin:0 0 8px}
+
+.fc-panel{--desk-accent:var(--desk-finance)}
+.fc-row{display:grid;grid-template-columns:minmax(0,1fr) auto 120px;gap:8px;align-items:center;padding:7px 0;border-top:1px dotted var(--wr-rule)}
+.fc-l b{display:block;font:600 14.5px 'Spectral',Georgia,serif;color:var(--wr-ink)}
+.fc-n{display:block;font:11px/1.35 Arial,sans-serif;color:var(--wr-slate)}
+.fc-v{font:700 14px Arial,sans-serif;color:var(--wr-ink);white-space:nowrap}
+.fc-up{color:var(--desk-finance);font-weight:700}.fc-dn{color:var(--wr-seal);font-weight:700}
+.fc-sp path{fill:none;stroke:var(--desk-finance);stroke-width:1.6}.fc-sp circle{fill:var(--desk-finance)}
+.fc-band{stroke:var(--wr-slate);stroke-width:.8;stroke-dasharray:3 3;opacity:.7}
+@media(max-width:420px){.fc-row{grid-template-columns:minmax(0,1fr) auto;}.fc-sp{grid-column:1/-1;width:100%}}
+.hc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.hc{display:block;padding:8px 9px;border:1px solid var(--wr-rule);border-radius:4px;text-decoration:none;color:var(--wr-ink)}
+.hc-l{display:block;font:11px Arial,sans-serif;color:var(--wr-slate)}.hc-v{display:block;font:700 19px 'Spectral',Georgia,serif;margin:1px 0}.hc-s{display:block;font:11px/1.35 Arial,sans-serif;color:var(--wr-slate)}
+.hc-bad{border-color:var(--wr-seal)}.hc-bad .hc-v{color:var(--wr-seal)}
+@media(max-width:420px){.hc-row{grid-template-columns:1fr}}
+.xb{margin:0 0 10px}
+.xv{display:flex;gap:8px;padding:6px 0;border-top:1px dotted var(--wr-rule);text-decoration:none;color:var(--wr-ink)}
+.xv img{flex:0 0 96px;width:96px;height:54px;object-fit:cover;border-radius:3px;background:var(--wr-panel)}
+.xv b,.xr b{display:block;font:500 14px/1.32 'Spectral',Georgia,serif}
+.xv i,.xr i{display:block;font:normal 11px Arial,sans-serif;color:var(--wr-slate);margin-top:2px}
+.xr{display:block;padding:6px 0;border-top:1px dotted var(--wr-rule);text-decoration:none;color:var(--wr-ink)}
+
+.cv,.cv-sec,.cv-tc,.cv-s,.cv-grid>*{min-width:0;overflow-wrap:anywhere}
+.cv-sec{margin:0 0 18px}.cv-sec h3{font:700 19px 'Spectral',Georgia,serif;margin:0 0 6px;padding-top:10px;border-top:2px solid var(--hue,#9B3D6E)}
+.cv-sec h3 span{font:400 12px Arial,sans-serif;color:var(--wr-slate);margin-left:4px}
+.cv-trend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:4px 18px}
+.cv-th{font:700 12px Arial,sans-serif;color:var(--hue,#9B3D6E);padding:4px 0}
+.cv-tc ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.cv-tc li{counter-increment:n;border-top:1px dotted var(--wr-rule)}
+.cv-tc li a{display:grid;grid-template-columns:20px minmax(0,1fr) auto;column-gap:6px;padding:5px 0;text-decoration:none;color:var(--wr-ink)}
+.cv-tc li a::before{content:counter(n);font:700 13px Arial,sans-serif;color:var(--wr-slate);grid-row:span 2}
+.cv-tc b{font:500 14.5px/1.3 'Spectral',Georgia,serif}.cv-tc i{grid-column:2;font:normal 11.5px/1.3 Arial,sans-serif;color:var(--wr-slate)}
+.cv-tc em{grid-column:3;grid-row:1;font:normal 11px Arial,sans-serif;color:var(--wr-slate);white-space:nowrap}
+.cv-hint{font:11px Arial,sans-serif;color:var(--wr-slate);margin:2px 0 6px}
+.cv-grow{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;align-items:flex-start;-webkit-overflow-scrolling:touch}.cv-grow::-webkit-scrollbar{display:none}
+.cv-g{flex:0 0 138px;font:12px/1.35 Arial,sans-serif;color:var(--wr-ink)}
+.cv-g a{position:relative;display:block}.cv-g img{width:138px;height:138px;object-fit:cover;border-radius:4px;display:block;background:var(--wr-panel)}
+.cv-gl{position:absolute;left:6px;top:6px;background:rgba(11,31,58,.82);color:#fff;font:700 11px Arial,sans-serif;padding:2px 6px;border-radius:3px}
+.cv-g b{display:block;font:600 14px/1.25 'Spectral',Georgia,serif;margin-top:5px}.cv-g i{display:block;font-style:normal;color:var(--wr-slate)}
+.cv-g small{display:block;font-size:11px;color:var(--wr-slate);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cv-trend.two{margin-top:6px}
+.cv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));min-width:0;gap:12px}
+.cv-s{display:block;text-decoration:none;color:var(--wr-ink);padding:6px 0;border-top:1px dotted var(--wr-rule)}
+.cv-grid .cv-s{border-top:0;padding:0}
+.cv-s img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;display:block;margin-bottom:5px;background:var(--wr-panel)}
+.cv-s b{display:block;font:500 15px/1.3 'Spectral',Georgia,serif}.cv-s i{display:block;font:normal 11.5px Arial,sans-serif;color:var(--wr-slate);margin-top:2px}
+.cv-note{font:italic 14.5px/1.4 'Spectral',Georgia,serif;color:var(--wr-ink);margin:0 0 8px}.cv-own{font:11.5px Arial,sans-serif;color:var(--wr-slate);margin:-2px 0 6px}.cv-own a{color:inherit;text-decoration:underline}
+.cv-cal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:2px 0 8px}
+.cv-cal a{display:block;border:1px solid var(--wr-rule);border-top:3px solid var(--hue,#9B3D6E);border-radius:4px;padding:8px 10px;text-decoration:none;color:var(--wr-ink);background:#fff}
+.cv-cal a{padding:7px 8px}.cv-cal em{display:block;font:700 18px 'Spectral',Georgia,serif;font-style:normal;color:var(--hue,#9B3D6E)}.cv-cal b{display:block;font:600 16px 'Spectral',Georgia,serif}.cv-cal i{display:block;font:normal 11px/1.35 Arial,sans-serif;color:var(--wr-slate)}@media(max-width:600px){.cv-cal i{font-size:10.5px}.cv-cal b{font-size:14.5px}}
+/* Phones: the ranked lists swipe sideways instead of stacking seven deep. */
+@media(max-width:700px){.cv-trend{align-items:flex-start;display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;padding-bottom:4px}.cv-trend::-webkit-scrollbar{display:none}.cv-trend .cv-tc{flex:0 0 84%;scroll-snap-align:start}}
+.cc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 10px}
+.cc-t{position:relative;display:block;min-width:0;text-decoration:none;color:var(--wr-ink);font:11px/1.3 Arial,sans-serif}
+.cc-t img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block;background:var(--wr-panel)}
+.cc-t b{display:block;font:600 12.5px/1.2 'Spectral',Georgia,serif;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cc-t i{display:block;font-style:normal;color:var(--wr-slate);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cc-s{display:grid;grid-template-columns:18px 1fr;column-gap:6px;padding:5px 0;border-top:1px dotted var(--wr-rule);text-decoration:none;color:var(--wr-ink)}
+.cc-s em{grid-row:span 2;font:700 13px Arial,sans-serif;font-style:normal;color:var(--wr-slate)}.cc-s b{font:500 14px/1.25 'Spectral',Georgia,serif}.cc-s i{font:normal 11px Arial,sans-serif;color:var(--wr-slate)}
+
+
+
+
+.hub-pulse { text-align: center; font-family: 'Courier New', Courier, monospace; font-size: 11px;
+  letter-spacing: .04em; color: #444; padding: 6px 8px;
+  border-top: 2px solid var(--desk-accent); border-bottom: 1px solid var(--wr-rule);
+  max-width: var(--wr-page); margin: 0 auto; }
+
+.hub-pulse a { color: var(--wr-ink); text-decoration: none; }
+
+.hub-pulse a:hover { color: var(--desk-accent); text-decoration: underline; }
+
+.hub-pv { font-weight: bold; color: var(--desk-accent); }
+
+.hub-pv--alert { color: var(--wr-seal); }
+
+.hub-pv--ink { color: var(--wr-ink); }
+
+.hub-pv--muted { color: var(--wr-slate); }
+
+.hub-pulse-sep { color: var(--desk-faint); }
+
+.hub-pulse-note { color: var(--desk-faint); font-size: 9px; }
+ .hub-pulse-note { display: none; }
+
+
+.hub-rulebar { max-width: 732px; margin: 0 auto; padding: 0 16px; }
+
+.hub-rule { border: none; border-top: 3px solid #000; margin: 12px 0 0; }
+
+.hub-rule-thin { border: none; border-top: 1px solid #ccc; margin: 3px 0 0; }
+
+
+
+.hub-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+  border-bottom: 1px solid var(--desk-rule); padding-bottom: 6px; margin: 36px 0 4px; }
+
+.hub-tag { font-family: 'Courier New', Courier, monospace; font-size: 10px; font-weight: bold;
+  letter-spacing: 2.5px; color: var(--desk-accent); text-transform: uppercase; }
+
+.hub-head-link { font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold;
+  letter-spacing: 1.5px; text-transform: uppercase; color: #667; text-decoration: none; white-space: nowrap; }
+
+.hub-head-link:hover { color: var(--desk-accent); }
+
+
+
+.hub-wlist { border-left: 2px solid var(--desk-accent); }
+
+.hub-w-item { display: flex; align-items: center; gap: 12px; padding: 9px 12px 9px 14px;
+  text-decoration: none; border-bottom: 1px solid var(--desk-rule); }
+
+.hub-w-item:last-child { border-bottom: none; }
+
+.hub-w-item:hover .hub-w-title { color: var(--desk-accent); }
+
+.hub-w-title { flex: 1; min-width: 0; font-size: 14.5px; line-height: 1.45; color: #222; }
+
+.hub-w-meta { flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 3px; }
+
+.hub-w-src { font-family: Arial, sans-serif; font-size: 10px; letter-spacing: 1px; color: #999; text-transform: uppercase; }
+
+.hub-w-date { font-family: Arial, sans-serif; font-size: 9px; letter-spacing: .5px; color: var(--desk-faint); }
+
+
+
+.hub-row { display: flex; align-items: flex-start; gap: 12px; padding: 9px 0;
+  border-bottom: 1px solid var(--desk-rule); }
+
+.hub-row:last-child { border-bottom: none; }
+
+.hub-row-key { font-family: 'Courier New', Courier, monospace; font-size: 10px; font-weight: bold;
+  color: var(--desk-accent); min-width: 84px; padding-top: 2px; }
+
+.hub-row-key--alert { color: var(--wr-seal); }
+
+.hub-row-key--muted { color: #667; }
+
+.hub-row-main { flex: 1; min-width: 0; }
+
+.hub-row-title { font-size: 14.5px; line-height: 1.4; color: #222; text-decoration: none; display: block; }
+
+a.hub-row-title:hover { color: var(--desk-accent); }
+
+.hub-row-meta { font-family: 'Courier New', Courier, monospace; font-size: 10px; color: var(--desk-faint); margin-top: 2px; }
+
+.hub-row-meta b { color: var(--desk-accent); font-weight: bold; }
+
+.hub-foot { font-family: 'Courier New', Courier, monospace; font-size: 9px; color: var(--desk-faint);
+  margin-top: 10px; line-height: 1.5; }
+
+
+
+.hub-kv-row { display: flex; align-items: baseline; gap: 12px; padding: 8px 0;
+  border-bottom: 1px solid var(--desk-rule); text-decoration: none; }
+
+.hub-kv-row:last-child { border-bottom: none; }
+
+.hub-kv-key { font-family: 'Courier New', Courier, monospace; font-size: 11px; font-weight: bold;
+  letter-spacing: .5px; color: var(--desk-accent); min-width: 122px; flex-shrink: 0; }
+
+.hub-kv-line { flex: 1; min-width: 0; font-size: 14px; line-height: 1.45; color: #222; }
+
+.hub-kv-row:hover .hub-kv-line { color: var(--desk-accent); }
+
+.hub-kv-date { font-family: Arial, sans-serif; font-size: 9px; letter-spacing: .5px; color: var(--desk-faint); flex-shrink: 0; }
+
+
+
+.hub-index { text-align: center; font-family: 'Courier New', Courier, monospace; font-size: 11px;
+  font-weight: bold; letter-spacing: .04em; color: #444; padding: 8px 10px; margin-top: 40px;
+  border-top: 1px solid var(--desk-accent); border-bottom: 1px solid var(--desk-accent); }
+
+.hub-index a { color: var(--wr-ink); text-decoration: none; margin: 0 10px; white-space: nowrap; }
+
+.hub-index a:hover { color: var(--desk-accent); text-decoration: underline; }
+
+  .hub-kv-row { flex-wrap: wrap; gap: 4px 12px; }
+
+  .hub-kv-key { min-width: 0; }
+
+  .hub-kv-date { display: none; }
+
+  .hub-row-key { min-width: 70px; }
+
+
+
+.hub-resource { max-width: var(--wr-col); }
+
+.hub-resource .subhead { font-family: var(--wr-meta); text-transform: none; letter-spacing: 0; color: var(--wr-slate); }
+
+.hub-resource .hub-head { border-top: 3px solid #000; border-bottom: none; padding: 10px 0 0; margin: 44px 0 14px; }
+
+.hub-resource .hub-tag { font-family: var(--wr-text); font-size: 13px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--wr-ink); }
+
+.hub-resource .hub-head-link { font-family: var(--wr-meta); font-size: 11px; font-weight: normal; letter-spacing: 0; text-transform: none; color: var(--wr-slate); }
+
+.hub-resource .hub-head-link:hover { color: var(--wr-seal); }
+
+.hub-desk { margin-top: 26px; }
+
+.hub-people { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; }
+
+.hub-person { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+
+.hub-face { width: 64px; height: 64px; object-fit: cover; border: 1px solid #ddd; }
+
+.hub-person-text { display: flex; flex-direction: column; }
+
+.hub-person-name { font-family: var(--wr-display); font-size: 19px; color: var(--wr-ink); }
+
+.hub-person-zh { font-size: 13px; color: #666; letter-spacing: 2px; margin-left: 6px; }
+
+.hub-person-role { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); margin-top: 3px; }
+
+.hub-person:hover .hub-person-name { color: var(--wr-seal); }
+
+.hub-promise { font-family: var(--wr-text); font-size: 17px; line-height: 1.5; font-style: italic; color: #333; margin: 18px 0 0; padding-left: 12px; border-left: 3px solid var(--wr-seal); }
+
+.hub-latest { margin-top: 22px; padding: 10px 0; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; font-family: var(--wr-text); font-size: 15px; line-height: 1.5; }
+
+.hub-latest .hub-tag { margin-right: 6px; }
+
+.hub-latest > a { font-family: var(--wr-text); font-size: 16px; font-weight: 600; color: var(--wr-ink); text-decoration: none; }
+
+.hub-latest > a:hover { color: var(--wr-seal); }
+
+.hub-latest-meta { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); margin-left: 6px; }
+
+.hub-latest-meta a { color: var(--wr-slate); text-decoration: none; }
+
+.hub-latest-meta a:hover { color: var(--wr-seal); }
+
+.hub-stats { display: flex; flex-wrap: wrap; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; }
+
+.hub-stat { flex: 1 1 110px; display: flex; flex-direction: column; padding: 12px 10px 10px; text-decoration: none; border-right: 1px solid #eee; }
+
+.hub-stat:last-child { border-right: none; }
+
+.hub-stat-n { font-family: var(--wr-display); font-size: 30px; line-height: 1; color: var(--wr-ink); }
+
+.hub-stat-n.hub-stat--alert { color: var(--wr-seal); }
+
+.hub-stat-s { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); margin-left: 6px; }
+
+.hub-stat-l { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); margin-top: 8px; }
+
+.hub-resource .hub-foot { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); margin-top: 10px; line-height: 1.5; }
+
+.hub-resource .hub-row { border-bottom: 1px solid #ddd; }
+
+.hub-resource .hub-row-key { font-family: var(--wr-meta); font-size: 11px; font-weight: 600; color: var(--wr-ink); min-width: 92px; padding-top: 3px; }
+
+.hub-resource .hub-row-key--alert { color: var(--wr-seal); }
+
+.hub-resource .hub-row-key--muted { color: var(--wr-slate); }
+
+.hub-resource .hub-row-title { font-family: var(--wr-text); font-size: 16px; font-weight: 600; color: var(--wr-ink); }
+
+.hub-resource a.hub-row-title:hover { color: var(--wr-seal); }
+
+.hub-resource .hub-row-meta { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); margin-top: 3px; }
+
+.hub-resource .hub-row-meta b { color: var(--wr-seal); }
+
+.hub-resource .hub-kv-row { border-bottom: 1px solid #ddd; }
+
+.hub-resource .hub-kv-key { font-family: var(--wr-text); font-size: 15px; font-weight: 600; letter-spacing: 0; color: var(--wr-ink); min-width: 122px; }
+
+.hub-resource .hub-kv-line { font-family: var(--wr-text); font-size: 15px; color: #222; }
+
+.hub-resource .hub-kv-row:hover .hub-kv-line { color: var(--wr-seal); }
+
+.hub-resource .hub-kv-date { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); }
+
+.hub-tools { margin-top: 4px; }
+
+.hub-tool { display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-bottom: 1px solid #ddd; text-decoration: none; }
+
+.hub-tool-title { font-family: var(--wr-display); font-size: 18px; color: var(--wr-ink); }
+
+.hub-tool:hover .hub-tool-title { color: var(--wr-seal); }
+
+.hub-tool-desc { font-family: var(--wr-text); font-size: 15px; line-height: 1.5; color: #444; }
+
+.hub-tool-go { font-family: var(--wr-meta); font-size: 11px; font-weight: 600; color: var(--wr-seal); margin-top: 2px; }
+
+.hub-archive { margin-top: 8px; }
+
+.hub-arch { display: flex; align-items: baseline; gap: 12px; padding: 8px 0; border-bottom: 1px solid #ddd; text-decoration: none; }
+
+.hub-arch:last-child { border-bottom: none; }
+
+.hub-arch-date { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); min-width: 52px; flex-shrink: 0; }
+
+.hub-arch-title { flex: 1; font-family: var(--wr-text); font-size: 15px; font-weight: 600; color: var(--wr-ink); }
+
+.hub-arch:hover .hub-arch-title { color: var(--wr-seal); }
+
+.hub-arch-by { font-family: var(--wr-meta); font-size: 11px; color: var(--wr-slate); flex-shrink: 0; }
+
+.hub-theses .hub-thesis { font-family: var(--wr-text); font-size: 17px; line-height: 1.6; color: #111; margin: 0; padding: 10px 0; border-bottom: 1px solid #ddd; }
+
+.hub-theses .hub-thesis:last-of-type { border-bottom: none; }
+
+.hub-latest .hub-tag { display: block; margin: 0 0 4px; }
+
+.hub-latest > a { display: block; }
+
+.hub-latest-meta { display: block; margin: 4px 0 0; }
+
+  .hub-stat { flex-basis: 30%; }
+
+
+
+.hub-map { display: block; width: 100%; height: auto; margin: 2px 0 6px; }
+
+.hub-map-land { fill: color-mix(in srgb, var(--desk-accent) 9%, #fff); stroke: color-mix(in srgb, var(--desk-accent) 35%, #fff); stroke-width: 0.6; }
+
+.hub-map-dot circle { fill: #9a9a9a; stroke: #fff; stroke-width: 1.5; }
+
+.hub-map-dot--watch circle { fill: #fff; stroke: var(--desk-accent); stroke-width: 2.2; }
+
+.hub-map-dot--moved circle { fill: var(--desk-accent); stroke: #fff; stroke-width: 1.5; }
+
+.hub-map-dot text { font-family: var(--wr-meta); font-size: 11px; font-weight: 700; fill: var(--wr-ink); paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+
+.hub-map a:hover circle { stroke: var(--wr-ink); }
+
+.hub-latest--next { margin-top: 0; border-top: none; }
+
+
+.hub-notice { margin-top: 36px; padding-top: 12px; border-top: 1px solid #ddd; }
+
+.hub-notice a { color: inherit; }
+
+.hub-map-summary { font-family: var(--wr-text); font-size: 15px; line-height: 1.55; color: var(--wr-ink); margin: 0 0 10px; }
+:root{--desk-accent:var(--hue);--wr-meta:Arial,sans-serif}
+.instr{--desk-accent:#A05A1F}.instr .fp-panel{margin:0}
 .ai-colophon{max-width:760px;margin:28px auto 0;padding:0 16px;text-align:center;font:12px/1.5 Arial,sans-serif;color:#5A6470}.ai-colophon a{color:inherit}
 </style>
 <style data-wr-reading-fonts>@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-Regular.ttf')}@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-SemiBold.ttf');font-weight:600 900}@font-face{font-family:'Playfair Display';src:url('/fonts/reading/PlayfairDisplay.ttf');font-weight:100 900}</style><style data-wr-reading>
@@ -268,8 +789,8 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
 .wr-reading .reader-links{max-width:720px;margin:32px auto;padding:24px;border-top:1px solid #d6d7d8;font-size:14px;line-height:1.8}
 .wr-reading .reader-links summary{cursor:pointer}
 .wr-reading .reader-links nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0}
-</style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release><meta name="wr-publication-id" content="a341a1b8cf261b783a4e4119127a476f59db02a4633406a238febad229c115d8">
-<meta name="wr-built-at" content="2026-12-09T01:05:43.179Z">
+</style><meta name="wr-reader-chrome" content="2026-12-04" data-reader-release><meta name="wr-publication-id" content="3776989c543700c901aea56363c3ef271c6d4de49811947da82a27f68b083c4d">
+<meta name="wr-built-at" content="2026-12-09T07:05:40.228Z">
 </head>
 <body class="wr-reading">
 <style data-wr-reading-fonts>@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-Regular.ttf')}@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-SemiBold.ttf');font-weight:600 900}@font-face{font-family:'Playfair Display';src:url('/fonts/reading/PlayfairDisplay.ttf');font-weight:100 900}</style><style data-wr-reading>
@@ -345,14 +866,47 @@ body.wr-reading>.standing-disclaimer,.wr-reading .br-nav>.standing-disclaimer{ma
       <div class="by"><a href="/briefings/2026-12-06-sports" style="color:var(--hue);font-weight:700">Read the take &rarr;</a></div>
     </div>
   </section>
+  <section class="sec"><div class="instr" style="--hue:#A05A1F"><section class="taiwan-tracker"><h3>Taiwan in competition</h3><p class="hub-foot" style="font:13px/1.5 Arial,sans-serif;color:inherit">International and regional competition reports: participation, progression and results. Updated 9 Dec, 14:45 HKT. 3/24 sources available. Source publication dates appear below. This source watch is not a complete federation entry list.</p><div class="hub-row"><span class="hub-row-key">Competition report<br>2026-12-08</span><div class="hub-row-main"><a class="hub-row-title" href="https://www.cna.com.tw/news/aspt/202612080286.aspx" target="_blank" rel="noopener noreferrer">印尼帕拉羽球賽台灣摘1銀1銅　方振宇盼帕運再突破</a><div class="hub-row-meta">中央社 CNA</div></div></div></section><div class="sc-strip"><a class="sc-card" href="/hkjc-read" style="--hue:var(--desk-finance)"><div class="sc-h">HKJC<span class="sc-lg">Racing</span></div><div class="sc-next">Next Happy Valley <span>12-09</span></div><div class="sc-last">Bet of the night: GRIT SPIRIT <span>R2</span></div></a></div></div></section>
   
-  
-  <section class="sec"><h2>Latest</h2><ul class="latest"><li><a href="https://www.theguardian.com/sport/2026/dec/08/black-former-unc-football-staffer-sues-school-and-says-colleague-wanted-to-be-called-master" rel="noopener">UNC Sued Over Alleged 'Master' Demand</a><span>The Guardian · 5 h</span></li><li><a href="https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Ethiopian track medalist killed at 20</a><span>BBC Sport · 8 h</span></li><li><a href="https://www.theguardian.com/sport/2026/dec/07/seahawks-cowboys-zach-charbonnet-dak-prescott-nfl" rel="noopener">Cowboys Crushed, Seattle Storms Into Playoff Hunt</a><span>The Guardian · 21 h</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Loss to Barca shows how Man City have fallen behind - and they could fall further</a><span>BBC Sport · 58 min</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">No protests, but no win - Man Utd continue with baby steps</a><span>BBC Sport · 1 h</span></li></ul>
-    <details class="latest"><summary>20 more headlines</summary><ul class="latest"><li><a href="https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Hamilton to keep speaking up despite Musk's 'hypocrite' comment</a><span>BBC Sport · 2 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller" rel="noopener">Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller</a><span>The Guardian · 2 h</span></li><li><a href="https://www.bbc.co.uk/sport/mixed-martial-arts/articles/crkgvplj2q73o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">White apologised to Obamas for Hokit insults</a><span>BBC Sport · 3 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report" rel="noopener">Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw</a><span>The Guardian · 3 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report" rel="noopener">Raphinha sinks Manchester City after Haaland makes impression at Barcelona</a><span>The Guardian · 3 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report" rel="noopener">Willan Pacho rescues European champions PSG to force Aston Villa draw</a><span>The Guardian · 3 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president" rel="noopener">Victor Montagliani to be re-elected unopposed as Concacaf president</a><span>The Guardian · 3 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/west-ham-middlesbrough-championship-match-report" rel="noopener">Lankshear and Joseph strike to reward slick Middlesbrough and deepen West Ham’s woes</a><span>The Guardian · 3 h</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Man Utd keen on Spurs' Udogie - Wednesday's gossip</a><span>BBC Sport · 4 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict" rel="noopener">Mourinho Demands United's 2018 Crown</a><span>The Guardian · 4 h</span></li><li><a href="https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">McLaren Challenge Norris Penalty Worth £7.7 Million</a><span>BBC Sport · 4 h</span></li><li><a href="https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Carse Eyes England Test Recall</a><span>BBC Sport · 5 h</span></li><li><a href="https://www.theguardian.com/sport/2026/dec/08/javokhir-sindarov-gukesh-world-chess-championship-game-12-win" rel="noopener">Sindarov sacrifices queen, closes on crown</a><span>The Guardian · 6 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute" rel="noopener">Anfield Remembers Jota, Alisson Makes Pledge</a><span>The Guardian · 6 h</span></li><li><a href="https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Klitschko predicts victory for 'powerhouse' Joshua</a><span>BBC Sport · 7 h</span></li><li><a href="https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">IOC chief opposes athlete bans over war</a><span>BBC Sport · 8 h</span></li><li><a href="https://www.theguardian.com/sport/2026/dec/08/formula-one-f1-2026-season-review-2027-predictions" rel="noopener">F1 season review and 2027 predictions: big beasts knuckle down for new regulations</a><span>The Guardian · 8 h</span></li><li><a href="https://www.nfl.com/videos/will-rain-ruin-bengals-chances-vs-chiefs-the-nfl-report" rel="noopener">Will rain ruin Bengals chances vs. Chiefs? | 'The NFL Report'</a><span>NFL · 9 h</span></li><li><a href="https://www.nfl.com/videos/nick-shook-provides-his-week-14-outlook-for-the-jaguars-the-nfl-report" rel="noopener">Nick Shook provides his Week 14 outlook for the Jaguars | 'The NFL Report'</a><span>NFL · 9 h</span></li><li><a href="https://www.nfl.com/videos/the-nfl-report-predicts-packers-vs-bills-matchup" rel="noopener">'The NFL Report' predicts Packers vs. Bills matchup</a><span>NFL · 9 h</span></li></ul></details></section>
+  <section class="sec"><h2>Latest</h2><ul class="latest"><li><a href="https://www.theguardian.com/sport/2026/dec/08/black-former-unc-football-staffer-sues-school-and-says-colleague-wanted-to-be-called-master" rel="noopener">UNC Sued Over Alleged 'Master' Demand</a><span>The Guardian · 11 h</span></li><li><a href="https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Ethiopian track medalist killed at 20</a><span>BBC Sport · 14 h</span></li><li><a href="https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">How friends risked a house deposit on radio rights after sandpapergate</a><span>BBC Sport · 32 min</span></li><li><a href="https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza" rel="noopener">Lewis Hamilton welcomes scrutiny after Elon Musk calls him ‘hypocrite’ over Gaza remarks</a><span>The Guardian · 4 h</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Loss to Barca shows how Man City have fallen behind - and they could fall further</a><span>BBC Sport · 7 h</span></li></ul>
+    <details class="latest"><summary>20 more headlines</summary><ul class="latest"><li><a href="https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">No protests, but no win - Man Utd continue with baby steps</a><span>BBC Sport · 7 h</span></li><li><a href="https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Hamilton to keep speaking up despite Musk's 'hypocrite' comment</a><span>BBC Sport · 8 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller" rel="noopener">Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller</a><span>The Guardian · 8 h</span></li><li><a href="https://clutchpoints.com/mlb/los-angeles-dodgers/dodgers-news-new-balance-renames-sports-research-lab-shohei-ohtani" rel="noopener">New Balance renames Sports Research Lab after Dodgers star Shohei Ohtani</a><span>ClutchPoints · 9 h</span></li><li><a href="https://www.givemesport.com/arsenal-real-madrid-team-news-starting-lineups-champions-league-26-27/" rel="noopener">Arsenal vs Real Madrid: Team News and Predicted Lineups for Champions League Clash</a><span>GiveMeSport · 9 h</span></li><li><a href="https://www.bbc.co.uk/sport/mixed-martial-arts/articles/crkgvplj2q73o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">White apologised to Obamas for Hokit insults</a><span>BBC Sport · 9 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report" rel="noopener">Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw</a><span>The Guardian · 9 h</span></li><li><a href="https://www.skysports.com/f1/news/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated" rel="noopener">F1 Driver Ratings: Kimi Antonelli, Max Verstappen, Lando Norris, Lewis Hamilton and rest of 2026 Formula 1 grid rated</a><span>Sky Sports · 9 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report" rel="noopener">Raphinha sinks Manchester City after Haaland makes impression at Barcelona</a><span>The Guardian · 9 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report" rel="noopener">Willan Pacho rescues European champions PSG to force Aston Villa draw</a><span>The Guardian · 9 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president" rel="noopener">Victor Montagliani to be re-elected unopposed as Concacaf president</a><span>The Guardian · 9 h</span></li><li><a href="https://www.theguardian.com/football/2026/dec/08/west-ham-middlesbrough-championship-match-report" rel="noopener">Lankshear and Joseph strike to reward slick Middlesbrough and deepen West Ham’s woes</a><span>The Guardian · 9 h</span></li><li><a href="https://clutchpoints.com/nfl/nfl-stories/chiefs-vs-bengals-bold-predictions-nfl-week-14" rel="noopener">Chiefs vs. Bengals bold predictions for NFL Week 14</a><span>ClutchPoints · 9 h</span></li><li><a href="https://www.msn.com/en-ca/sports/soccer/real-madrid-s-reliance-on-former-man-city-star-exposed-by-extraordinary-la-liga-statistic/ar-AA2j9ZpT" rel="noopener">Real Madrid's reliance on former Man City star exposed by extraordinary La Liga statistic</a><span>Lente Desportiva on MSN · 10 h</span></li><li><a href="https://sports.yahoo.com/nba/articles/lakers-promising-sign-brook-lopez-052938858.html" rel="noopener">Lakers Get Promising Sign On Brook Lopez Trade Dreams</a><span>Yahoo Sports · 10 h</span></li><li><a href="https://sports.yahoo.com/mlb/articles/york-yankees-aaron-judge-announces-052115339.html" rel="noopener">New York Yankees’ Aaron Judge Announces Personal News During MLB Lockout</a><span>Yahoo Sports · 10 h</span></li><li><a href="https://sports.yahoo.com/nba/articles/not-falling-gimmick-nothing-gonna-051835725.html" rel="noopener">‘Not Falling for This Gimmick,’ ‘Nothing Is Gonna Happen’, Fans Scoff As Insider Says Warriors Are ‘Gearing Up for Significant Moves’ Around Stephen Curry</a><span>Yahoo Sports · 10 h</span></li><li><a href="https://www.nytimes.com/athletic/7844485/2026/12/09/liverpool-porto-callum-walsh-interview/" rel="noopener">The ex-Liverpool coach and ‘football geek’ back at Anfield via Brazil, Qatar and Florida</a><span>The New York Times · 10 h</span></li><li><a href="https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">Man Utd keen on Spurs' Udogie - Wednesday's gossip</a><span>BBC Sport · 10 h</span></li><li><a href="https://www.msn.com/en-us/news/other/three-key-lakers-players-missed-tuesdays-practice/ar-AA2jabH4" rel="noopener">Three key Lakers players missed Tuesday's practice</a><span>Lakers Wire on MSN · 10 h</span></li></ul></details></section>
   <section class="sec"><h2>Earlier from this desk</h2><div class="earlier"><article class="earlier-story"><a href="/briefings/2026-12-05-sports"><b>European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat | European club football | The Guardian</b></a><span class="story-byline" data-story-author="The Wang Report"><b>The Wang Report</b><span> · AI analysis</span></span><time datetime="2026-12-05T09:27:02.702Z">Saturday 5 December</time></article><article class="earlier-story"><a href="/briefings/2026-11-29-sports-midday"><b>ESPN lists Tennessee's 26-12 win over Vanderbilt, home playoff game unconfirmed</b></a><span class="story-byline" data-story-author="Dev Chatterjee"><a class="byline-profile" href="/masthead/dev-chatterjee"><img class="journalist-face" src="/masthead/img/thumbs/dev-chatterjee.jpg" alt="" width="28" height="28" loading="lazy"><b>Dev Chatterjee</b></a><span> · AI analysis</span></span><time datetime="2026-11-29T04:58:58.575Z">Sunday 29 November</time></article><article class="earlier-story"><a href="/briefings/2026-11-28-sports-midday"><b>Steelers vs Broncos and Texas vs Texas A&amp;M scores remain unconfirmed</b></a><span class="story-byline" data-story-author="Dev Chatterjee"><a class="byline-profile" href="/masthead/dev-chatterjee"><img class="journalist-face" src="/masthead/img/thumbs/dev-chatterjee.jpg" alt="" width="28" height="28" loading="lazy"><b>Dev Chatterjee</b></a><span> · AI analysis</span></span><time datetime="2026-11-28T05:01:29.325Z">Saturday 28 November</time></article></div></section>
   <p class="foot">Everything on this desk, in full: <a href="/board#sports">the Board</a></p>
 </main>
-
+<script>
+(function(){
+  var SCHED=[];for(var hh=0;hh<24;hh++){SCHED.push(hh*60+15,hh*60+45);}
+  function hk(d){var p=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Hong_Kong'}).formatToParts(d);var h=0,m=0;p.forEach(function(x){if(x.type==='hour')h=+x.value;if(x.type==='minute')m=+x.value;});return h*60+m;}
+  function ago(d,now){var m=Math.round((now-d)/60000);if(m<1)return 'now';if(m<60)return m+' min';var h=Math.round(m/60);if(h<24)return h+' h';return Math.round(h/24)+' d';}
+  function pad(n){return (n<10?'0':'')+n;}
+  var LS=null;try{LS=window.localStorage;}catch(e){}
+  var last=0;try{last=+(LS&&LS.getItem('wr-board-last'))||0;}catch(e){}
+  var read={};try{read=JSON.parse((LS&&LS.getItem('wr-board-read'))||'{}');}catch(e){}
+  var items=document.querySelectorAll('[data-ts]');
+  function tick(){
+    var now=new Date();
+    items.forEach(function(el){var t=new Date(el.getAttribute('data-ts'));var tm=el.querySelector('time');if(tm)tm.textContent=ago(t,now);});
+    var w=document.getElementById('bd-when');
+    if(w){var b=new Date(w.getAttribute('data-built'));var cur=hk(now);var next=null;for(var i=0;i<SCHED.length;i++){if(SCHED[i]>cur+1){next=SCHED[i];break;}}var wait=next==null?(SCHED[0]+24*60-cur):(next-cur);next=next==null?SCHED[0]:next;var wh=Math.floor(wait/60),wm=wait%60;
+      w.innerHTML='updated <b>'+ago(b,now)+' ago</b> · next refresh about '+pad(Math.floor(next/60))+':'+pad(next%60)+' HKT (in '+(wh?wh+' h ':'')+wm+' min)';}
+  }
+  items.forEach(function(el){
+    if(!el.matches('li'))return;
+    var a=el.querySelector('a');if(!a)return;
+    var t=new Date(el.getAttribute('data-ts')).getTime();
+    if(last&&t>last)el.classList.add('new');
+    if(read[a.href])el.classList.add('read');
+    a.addEventListener('click',function(){read[a.href]=1;el.classList.add('read');el.classList.remove('new');try{var k=Object.keys(read);if(k.length>600){k.slice(0,k.length-600).forEach(function(x){delete read[x];});}LS&&LS.setItem('wr-board-read',JSON.stringify(read));}catch(e){}});
+  });
+  document.querySelectorAll('.bd-list .x').forEach(function(b){b.addEventListener('click',function(ev){ev.preventDefault();var li=b.closest('li');var s=li.querySelector('.snip');if(!s)return;var open=s.hasAttribute('hidden');if(open){s.removeAttribute('hidden');b.textContent='−';}else{s.setAttribute('hidden','');b.textContent='+';}b.setAttribute('aria-expanded',open?'true':'false');});});
+  document.querySelectorAll('.less').forEach(function(b){b.addEventListener('click',function(){var d=b.closest('details');if(d){d.open=false;d.scrollIntoView({block:'nearest'});}});});
+  if('IntersectionObserver' in window){var chips={};document.querySelectorAll('.nh-desks a[href^="#"]').forEach(function(a){chips[a.getAttribute('href').slice(1)]=a;});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=chips[{health:'science',culture:'science'}[e.target.id]||e.target.id]||chips.top;if(!a)return;Object.keys(chips).forEach(function(k){chips[k].classList.remove('on');});a.classList.add('on');if(a.scrollIntoView)a.parentNode.scrollTo({left:a.offsetLeft-12,behavior:'smooth'});});},{rootMargin:'-100px 0px -70% 0px'});
+    document.querySelectorAll('.bd-desk[id]').forEach(function(s){io.observe(s);});}
+  try{LS&&LS.setItem('wr-board-last',String(Date.now()));}catch(e){}
+  tick();setInterval(tick,60000);
+})();
+</script>
 <div class="ai-colophon">The Wang Report uses OpenAI models through Codex under human editorial oversight. See our <a href="/editorial-standards">Editorial Standards</a>.</div>
 
 
