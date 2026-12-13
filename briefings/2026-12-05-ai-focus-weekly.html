@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ECMWF used an earlier AI forecast to reject buoy readings that created false lows</title>
   <meta name="description" content="The experiment shows how much an observation-driven weather model still depends on deciding which measurements to accept.">
-  <link rel="canonical" href="https://wangreport.com/briefings/2026-12-05-ai-focus-weekly">
+  <link rel="canonical" href="https://wangreport.com/briefings/2026-12-05-ai-focus-weekly.html">
   <link rel="alternate" type="application/rss+xml" title="The Wang Report" href="https://wangreport.com/feed.xml">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="article">
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="en_HK">
   <meta property="og:title" content="ECMWF used an earlier AI forecast to reject buoy readings that created false lows · Aya Nakamura · THE WANG REPORT">
   <meta property="og:description" content="The experiment shows how much an observation-driven weather model still depends on deciding which measurements to accept.">
-  <meta property="og:url" content="https://wangreport.com/briefings/2026-12-05-ai-focus-weekly">
+  <meta property="og:url" content="https://wangreport.com/briefings/2026-12-05-ai-focus-weekly.html">
   <meta property="og:image" content="https://wangreport.com/img/og-default.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ECMWF used an earlier AI forecast to reject buoy readings that created false lows · Aya Nakamura · THE WANG REPORT">
@@ -22,7 +22,7 @@
   <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="/style.css?v=08003390ba">
+  <link rel="stylesheet" href="/style.css">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   
@@ -111,9 +111,46 @@ body.wr-reading { margin:0; background:#F9F8F6; color:#0B1F3A; font-family:Spect
 .wr-reading .wr-strip button { white-space:nowrap; }
 @media(max-width:600px) { .wr-reading .wr-strip { grid-template-columns:minmax(0,1fr); } }
 @media(max-width:600px) { .wr-reading .reading-main,.wr-reading .br-wrap,.wr-reading .iss-wrap.view-wrap,.wr-reading .col-wrap { padding:24px 20px 48px; } .wr-reading .reading-mast { padding:22px 20px 18px; } }
+</style><style data-wr-article-reading>
+.article-graphic{margin:26px 0 30px;padding:17px 0 16px;border-block:1px solid #0B1F3A;font:400 16px/1.45 Spectral,Georgia,serif;clear:both}
+.article-graphic .graphic-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.article-graphic .graphic-label{color:#B0241E;font-size:14px;font-weight:600}
+.article-graphic h3{color:#0B1F3A;font:600 clamp(22px,4vw,29px)/1.17 Spectral,Georgia,serif;margin:4px 0 8px;text-wrap:balance}
+.article-graphic .graphic-caption{color:#0B1F3A;margin:0 0 11px}
+.article-graphic figcaption,.article-graphic .graphic-detail,.article-graphic summary{font:400 14px/1.4 Spectral,Georgia,serif;color:#4c5c6d;margin-top:10px;overflow-wrap:anywhere}
+.article-graphic summary{cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:2px;padding:4px 0}
+.article-graphic .graphic-bars{list-style:none;padding:0;margin:0}
+.article-graphic .graphic-bars li{margin:8px 0 12px}
+.article-graphic .graphic-scale,.article-graphic .graphic-bar{display:flex;align-items:center;gap:9px;min-width:0}
+.article-graphic .graphic-scale .tick-labels{display:flex;justify-content:space-between;min-width:0;flex:1}
+.article-graphic .graphic-scale .tick-labels span{font:400 12px/1.3 Spectral,Georgia,serif;white-space:nowrap}
+.article-graphic .graphic-labels{display:flex;gap:5px 15px;flex-wrap:wrap;margin:8px 0}
+.article-graphic .graphic-labels span{display:flex;align-items:center;gap:5px;font-size:13px}
+.article-graphic .graphic-labels i{display:inline-block;width:12px;height:7px;background:#5a6d83}
+.article-graphic .graphic-labels span+span i,.article-graphic .graphic-bar+.graphic-bar .graphic-fill{background:#B0241E}
+.article-graphic .graphic-bar{margin:3px 0}
+.article-graphic .graphic-track{height:8px;border-left:1px solid #0B1F3A;flex:1;background:#e4e0d9}
+.article-graphic .graphic-fill{display:block;height:100%;background:#5a6d83}
+.article-graphic .graphic-value{width:65px;text-align:right;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.2}
+.article-graphic .graphic-steps{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:18px 0 0}
+.article-graphic .graphic-steps::before{content:'';position:absolute;top:6px;left:5px;right:4px;border-top:1px solid #aba9a3}
+.article-graphic .graphic-steps li{position:relative;padding:23px 0 0;min-width:0;overflow-wrap:anywhere}
+.article-graphic .graphic-steps li::before{content:'';position:absolute;top:0;left:0;width:12px;height:12px;box-sizing:border-box;background:#F9F8F6;border:2px solid #B0241E;border-radius:50%}
+.article-graphic .graphic-steps strong{display:block;color:#0B1F3A;font-size:17px;line-height:1.2;margin-bottom:5px}
+.article-reading-context{font:400 15px/1.45 Spectral,Georgia,serif;border-left:2px solid #B0241E;margin:12px 0 18px;padding:4px 12px}
+.article-reading-context a{font-weight:600;text-underline-offset:2px}
+.article-reading-context .related-kind{display:block;color:#4c5c6d;font-size:13px}
+.article-reading-context .related-note{display:block;margin-top:3px}
+@media(max-width:620px){
+ .article-graphic .graphic-steps{grid-template-columns:1fr;gap:15px;padding-left:24px}
+ .article-graphic .graphic-steps::before{top:6px;left:5px;right:auto;bottom:14px;border-top:0;border-left:1px solid #aba9a3}
+ .article-graphic .graphic-steps li{padding:0}
+ .article-graphic .graphic-steps li::before{top:4px;left:-24px}
+ .article-graphic .graphic-value{width:58px}
+}
 </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://wangreport.com/#website","name":"The Wang Report","alternateName":"Wang Report","url":"https://wangreport.com","description":"The Wang Report, independent news curation from Hong Kong covering geopolitics, finance, cyber, AI, and culture.","inLanguage":"en","publisher":{"@id":"https://wangreport.com/#organization"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"ECMWF used an earlier AI forecast to reject buoy readings that created false lows","description":"The experiment shows how much an observation-driven weather model still depends on deciding which measurements to accept.","datePublished":"2026-12-05T00:41:17.024Z","dateModified":"2026-12-05T00:41:17.024Z","mainEntityOfPage":"https://wangreport.com/briefings/2026-12-05-ai-focus-weekly","url":"https://wangreport.com/briefings/2026-12-05-ai-focus-weekly","image":["https://wangreport.com/img/og-default.png","https://wangreport.com/masthead/img/aya-nakamura.png"],"articleSection":"AI FOCUS","inLanguage":"en","isAccessibleForFree":true,"creditText":"AI-assisted editorial by The Wang Report","publishingPrinciples":"https://wangreport.com/editorial-standards","publisher":{"@type":"NewsMediaOrganization","@id":"https://wangreport.com/#organization","name":"The Wang Report","url":"https://wangreport.com","logo":{"@type":"ImageObject","url":"https://wangreport.com/img/og-default.png","width":1200,"height":630}},"author":{"@type":"Person","@id":"https://wangreport.com/masthead/aya-nakamura#person","name":"Aya Nakamura","jobTitle":"AI Desk, Senior Correspondent","url":"https://wangreport.com/masthead/aya-nakamura","worksFor":{"@id":"https://wangreport.com/#organization"},"disambiguatingDescription":"An authored editorial persona of The Wang Report; briefings under this byline are produced by AI under human editorial direction."}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"ECMWF used an earlier AI forecast to reject buoy readings that created false lows","description":"The experiment shows how much an observation-driven weather model still depends on deciding which measurements to accept.","datePublished":"2026-12-05T00:41:17.024Z","dateModified":"2026-12-05T00:41:17.024Z","mainEntityOfPage":"https://wangreport.com/briefings/2026-12-05-ai-focus-weekly","url":"https://wangreport.com/briefings/2026-12-05-ai-focus-weekly","image":["https://wangreport.com/img/og-default.png","https://wangreport.com/masthead/img/aya-nakamura.png"],"articleSection":"AI FOCUS","inLanguage":"en","isAccessibleForFree":true,"creditText":"AI-assisted editorial by The Wang Report","publishingPrinciples":"https://wangreport.com/editorial-standards.html","publisher":{"@type":"NewsMediaOrganization","@id":"https://wangreport.com/#organization","name":"The Wang Report","url":"https://wangreport.com","logo":{"@type":"ImageObject","url":"https://wangreport.com/img/og-default.png","width":1200,"height":630}},"author":{"@type":"Person","@id":"https://wangreport.com/masthead/aya-nakamura.html#person","name":"Aya Nakamura","jobTitle":"AI Desk, Senior Correspondent","url":"https://wangreport.com/masthead/aya-nakamura.html","worksFor":{"@id":"https://wangreport.com/#organization"},"disambiguatingDescription":"An authored editorial persona of The Wang Report; briefings under this byline are produced by AI under human editorial direction."}}</script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HHENRPSK4D"></script>
   <script>
@@ -149,17 +186,19 @@ body.wr-reading { margin:0; background:#F9F8F6; color:#0B1F3A; font-family:Spect
     
     <form class="wr-strip" method="post" action="/api/subscribe" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px;padding:10px 12px;background:#F0EFED;border-radius:6px;font-family:Arial,sans-serif">
   <input type="hidden" name="note" value="strip:briefings/2026-12-05-ai-focus-weekly">
-  <span style="flex:1 1 180px;font-size:13px;color:#0B1F3A;line-height:1.35">The Executive Brief, once a month, free. <a href="/subscribe" style="color:#5A6470">What it is</a></span>
+  <span style="flex:1 1 180px;font-size:13px;color:#0B1F3A;line-height:1.35">The Executive Brief, once a month, free. <a href="/subscribe.html" style="color:#5A6470">What it is</a></span>
   <label for="wr-strip-email" style="position:absolute;left:-9999px">Email address</label>
   <input id="wr-strip-email" name="email" type="email" autocomplete="email" required spellcheck="false" placeholder="you@firm.com" style="flex:1 1 160px;max-width:260px;font-size:16px;padding:8px 10px;border:1px solid #C8C0B0;border-radius:4px">
   <button type="submit" style="min-height:40px;font-size:13px;padding:8px 14px;color:#fff;background:#0B1F3A;border:1px solid #0B1F3A;border-radius:4px;cursor:pointer">Subscribe</button>
 </form>
     <div class="br-body">
       <p>Several drifting buoys reported air pressure more than 10 hPa below what ECMWF’s experimental AI weather system expected. Fed those readings, the model produced small, isolated low-pressure patches inside an area of high pressure. Rejecting the readings made the patches disappear.</p>
-        <p>Figure 3 in ECMWF’s November 3 account compares two 12-hour forecasts, both starting at 00 UTC on November 1. The difference was a screening step called a “first-guess check”. Incoming measurements were compared with a short-range AI-DOP forecast from the preceding observation window. That earlier prediction supplied a reference for identifying suspicious readings before they influenced the next forecast.</p>
+        <p><a href="https://www.ecmwf.int/en/about/media-centre/aifs-blog/2026/observations-forecasts-bringing-ai-dop-real-time" class="article-inline-source" data-link-kind="source">Figure 3 in ECMWF’s November 3 account</a> compares two 12-hour forecasts, both starting at 00 UTC on November 1. The difference was a screening step called a “first-guess check”. Incoming measurements were compared with a short-range AI-DOP forecast from the preceding observation window. That earlier prediction supplied a reference for identifying suspicious readings before they influenced the next forecast.</p>
         <p>The comparison demonstrates the effect of rejecting those inputs. ECMWF does not establish what caused the buoy discrepancies, give a universal rejection threshold, or show how reliably the check separates faulty readings from genuinely unexpected weather. Making an implausible patch disappear answers one question about input handling. Forecast accuracy requires further evidence.</p>
         <p>AI-DOP, short for Direct Observation Prediction, takes a different route through weather forecasting. Conventionally, ECMWF combines measurements with a short-range forecast to estimate the atmosphere’s current condition. That estimate, called an analysis, becomes the starting point for the next forecast.</p>
-        <p>The prototype instead works through five six-hour observation windows, covering 30 hours. It converts measurements into an internal representation of the weather, calculates how that representation evolves, then turns the result into predictions on a geographical grid. Its training uses gridded observations without conventional model analyses or historical reanalyses.</p>
+        <p>The prototype instead works through five six-hour observation windows, covering 30 hours. It converts measurements into an internal representation of the weather, calculates how that representation evolves, then turns the result into predictions on a geographical grid. Its training uses gridded observations without conventional model analyses or historical reanalyses.</p><figure class="article-graphic" data-graphic-kind="documented" aria-labelledby="article-graphic-title"><span class="graphic-label">Documented prototype</span><h3 id="article-graphic-title">How an observation reaches the experimental forecast</h3><div class="graphic-caption">The real-time AI-DOP prototype uses prior short forecasts to screen incoming observations before model inference. As documented on <time datetime="2026-11-03">3 November 2026</time>.</div><ol class="graphic-steps"><li><strong>Acquire and prepare</strong>ECMWF’s existing infrastructure gathers and standardises observations on its ten-minute cycle.</li><li><strong>Screen readings</strong>A short AI-DOP forecast from the previous window helps identify anomalous observations.</li><li><strong>Build the initial state</strong>The model processes observations in five six-hour windows, covering 30 hours.</li><li><strong>Predict and verify</strong>The model produces a forecast. ECMWF archives the forecast and observations for verification.</li></ol>
+  <figcaption data-graphic-source>Source <a href="https://www.ecmwf.int/en/about/media-centre/aifs-blog/2026/observations-forecasts-bringing-ai-dop-real-time">European Centre for Medium-Range Weather Forecasts</a> · <time datetime="2026-11-03">3 November 2026</time> · AI-DOP model, real-time workflow and Figures 1–3</figcaption>
+  <details class="graphic-detail"><summary>About this example</summary>The forecast initialised at 00:00 UTC on 1 November 2026 included drifting buoys that reported pressure more than 10 hPa below the model’s estimate. With the check enabled, the readings were rejected and the isolated low-pressure patches disappeared from that forecast. The example gives no general rejection threshold.</details></figure>
         <p>An earlier AI prediction can still help decide which fresh measurements enter this process. That is compatible with learning from observations alone: the training material and the checks applied to arriving data are different parts of the system. The forecast becomes both a prediction and a reference for screening subsequent observations.</p>
         <p>The practical attraction is speed. ECMWF’s existing observation-processing system supplies the prototype on a ten-minute cycle, and forecasts can be produced within minutes of the latest observations arriving. The team describes hourly or half-hourly updates as possible. Those possibilities remain distinct from an operational service.</p>
         <p>The evidence for forecast skill also needs its dates attached. The June 17 research paper reports training on 40 years of observations and competitive results against ECMWF’s physics-based Integrated Forecasting System on several key measures over a historical 2021/2022 evaluation period. It establishes a retrospective result.</p>
@@ -186,7 +225,7 @@ body.wr-reading { margin:0; background:#F9F8F6; color:#0B1F3A; font-family:Spect
   <div class="br-footer" style="margin-top:60px">THE WANG REPORT &middot; BRIEFINGS</div>
 </div>
 
-<div class="ai-colophon">The Wang Report uses OpenAI models through Codex under human editorial oversight. See our <a href="/editorial-standards">Editorial Standards</a>.</div><style>
+<div class="ai-colophon">The Wang Report uses OpenAI models through Codex under human editorial oversight. See our <a href="/editorial-standards.html">Editorial Standards</a>.</div><style>
 .sf{border-top:1px solid #E3DDD2;margin-top:28px;background:#F4F2EE;font-family:Arial,sans-serif}
 .sf-in{max-width:1080px;margin:0 auto;padding:22px 16px 36px}
 .sf-mark{font:900 20px/1 'Playfair Display',Georgia,serif;color:#0B1F3A;text-decoration:none}
