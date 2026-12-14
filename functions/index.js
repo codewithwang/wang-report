@@ -13,21 +13,25 @@ function newerRelease(a,b) {
   const x=releaseVersion(a),y=releaseVersion(b);
   return !!x&&(!y||x.version>y.version||(x.version===y.version&&x.at>y.at));
 }
+// The homepage changes independently of a static Pages deployment. A client
+// must revalidate this HTML before reusing a previous edition.
+const homepageCache = 'no-cache';
+function homepage(response, source) {
+  const headers = new Headers(response.headers);
+  headers.set('cache-control',homepageCache);
+  if (source) headers.set('x-wr-front',source);
+  return new Response(response.body,{status:response.status,statusText:response.statusText,headers});
+}
 export async function onRequestGet({ env, next }) {
   const deployed=await next();
   let html;
-  try { html=await env.SUBSCRIBERS?.get('board:html'); } catch { return deployed; }
-  if(!html)return deployed;
+  try { html=await env.SUBSCRIBERS?.get('board:html'); } catch { return homepage(deployed); }
+  if(!html)return homepage(deployed);
   if(deployed.ok){
     const staticHtml=await deployed.clone().text();
-    if(newerRelease(staticHtml,html)){
-      const headers=new Headers(deployed.headers);
-      headers.set('x-wr-front','static-newer-release');
-      headers.set('cache-control','public, max-age=60');
-      return new Response(staticHtml,{status:deployed.status,headers});
-    }
+    if(newerRelease(staticHtml,html))return homepage(deployed,'static-newer-release');
     // An unidentified KV value must not displace a valid identified Pages copy.
-    if(!releaseVersion(html)&&releaseVersion(staticHtml))return deployed;
+    if(!releaseVersion(html)&&releaseVersion(staticHtml))return homepage(deployed);
   }
-  return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=60','x-wr-front':'kv'}});
+  return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':homepageCache,'x-wr-front':'kv'}});
 }
