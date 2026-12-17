@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redis replaces package keys after development-system breach</title>
+  <meta name="description" content="Users of Redis’s package repository must replace the keys that authenticate downloads. The change addresses signing credentials, while the review of...">
+  <link rel="canonical" href="https://wangreport.com/briefings/2026-12-17-cyber-additional">
+  <link rel="alternate" type="application/rss+xml" title="The Wang Report" href="https://wangreport.com/feed.xml">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="The Wang Report">
+  <meta property="og:locale" content="en_HK">
+  <meta property="og:title" content="Redis replaces package keys after development-system breach · Kai Tanner · THE WANG REPORT">
+  <meta property="og:description" content="Users of Redis’s package repository must replace the keys that authenticate downloads. The change addresses signing credentials, while the review of...">
+  <meta property="og:url" content="https://wangreport.com/briefings/2026-12-17-cyber-additional">
+  <meta property="og:image" content="https://wangreport.com/img/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Redis replaces package keys after development-system breach · Kai Tanner · THE WANG REPORT">
+  <meta name="twitter:description" content="Users of Redis’s package repository must replace the keys that authenticate downloads. The change addresses signing credentials, while the review of...">
+  <meta name="twitter:image" content="https://wangreport.com/img/og-default.png">
+  <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css?v=08003390ba">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  
+  .br-nav { border-bottom: 1px solid #C8C0B0; }
+  .br-wrap { max-width: 680px; margin: 0 auto; padding: 0 20px 80px; }
+  .br-masthead { text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 3px; color: #5A6470; padding: 24px 0 4px; text-transform: uppercase; }
+  .br-rule { border: none; border-top: 3px solid #0B1F3A; margin: 0 0 4px; }
+  .br-rule-thin { border: none; border-top: 1px solid #C8C0B0; margin: 4px 0 32px; }
+  .br-entry { margin-bottom: 48px; padding-bottom: 48px; border-bottom: 1px solid #C8C0B0; }
+  .br-entry:last-child { border-bottom: none; }
+  .br-byline-row { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 20px; }
+  .br-avatar { width: 52px; height: 52px; border-radius: 50%; overflow: hidden; color: #fff; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; display: flex; align-items: center; justify-content: center; flex-shrink: 0; letter-spacing: 0.5px; }
+  .br-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+  .br-byline-text { flex: 1; min-width: 0; }
+  .br-section-tag { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; letter-spacing: 2px; color: #B0241E; text-transform: uppercase; display: block; margin-bottom: 3px; }
+  .br-journalist-name { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; color: #0B1F3A; display: block; }
+  .br-journalist-role { font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #5A6470; display: block; margin-top: 1px; }
+  .br-entry-date { font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: #5A6470; display: block; margin-top: 5px; }
+  .br-title {  font-size: 21px; font-weight: bold; line-height: 1.3; color: #0B1F3A; margin: 0 0 14px; }
+  .br-body p { font-size: 15px; line-height: 1.75; color: #0B1F3A; margin-bottom: 14px; }
+  .br-body p:last-child { margin-bottom: 0; }
+  .br-permalink { display: inline-block; margin-top: 14px; font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #B0241E; text-decoration: none; }
+  .br-permalink:hover { color: #0B1F3A; }
+  .br-empty { text-align: center; font-family: Arial, sans-serif; font-size: 13px; color: #5A6470; padding: 60px 0; }
+  .br-footer { font-family: Arial, sans-serif; font-size: 10px; color: #5A6470; text-align: center; margin-top: 40px; letter-spacing: 1px; }
+  .br-margin-note { margin-top: 24px; padding: 2px 0 2px 16px; border-left: 2px solid #C8C0B0;  font-style: italic; font-size: 13px; line-height: 1.7; color: #5A6470; }
+  .br-margin-verdict { font-weight: 600; color: #0B1F3A; margin-right: 2px; }
+  .br-margin-sig { font-style: normal; font-weight: 700; color: #5A6470; font-size: 10px; letter-spacing: 1px; margin-left: 8px; }
+  @media (max-width: 600px) { .br-avatar { width: 44px; height: 44px; font-size: 12px; } }
+
+  .br-wrap { padding-top: 20px; }
+  .br-back { font-family: Arial, sans-serif; font-size: 10px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #B0241E; text-decoration: none; display: block; margin-bottom: 32px; }
+  .take-sources { margin-top: 14px; padding-top: 10px; border-top: 1px solid #ddd; }
+.take-sources-tag { font-family: Spectral, Georgia, serif; font-size: 13px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #0B1F3A; margin: 0 0 6px; }
+.take-sources ul { list-style: none; margin: 0; padding: 0; }
+.take-sources li { font-family: Arial, Helvetica, sans-serif; font-size: 11px; line-height: 1.7; color: #333; }
+.take-sources li a { color: #0B1F3A; text-decoration: underline; }
+.take-source-meta { color: #777; font-size: 11px; }
+  .br-back:hover { color: #0B1F3A; }
+  .br-body h2 { font:700 22px/1.35 Georgia,serif; margin:30px 0 12px; color:#0B1F3A; }
+  .br-special-dek { font:italic 18px/1.5 Georgia,serif; color:#5A6470; margin:0 0 24px; }
+  .br-results{margin:16px 0;border:1px solid #d6dce1;border-radius:5px}.br-results summary{padding:14px;cursor:pointer;font:600 16px Arial,sans-serif}.br-results-scroll{overflow-x:auto}.br-results table{width:100%;border-collapse:collapse;font:14px/1.5 Arial,sans-serif}.br-results th,.br-results td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #e2e6e9}.br-results caption{text-align:left;padding:10px;font-weight:600}.br-results-featured{background:#fff4df}
+  .br-special-closing { border-top:2px solid #0B1F3A; margin-top:28px; padding-top:18px; }
+  .br-special-companion { border-top:1px solid #C8C0B0; padding-top:18px; margin-top:28px; font:15px/1.6 Georgia,serif; }
+  .br-art { margin: 14px 0 22px; } .br-art img { width: 100%; height: auto; display: block; border: 1px solid #C8C0B0; } .br-art figcaption { font: 11px Arial, sans-serif; color: #5A6470; margin-top: 5px; } .br-art-in { margin: 26px 0; } .br-art-in figcaption { font: italic 15px/1.45 Georgia, serif; color: #0B1F3A; border-left: 3px solid #B0241E; padding-left: 10px; margin-top: 8px; }</style><style data-wr-reading-fonts>@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-Regular.ttf')}@font-face{font-family:Spectral;src:url('/fonts/reading/Spectral-SemiBold.ttf');font-weight:600 900}@font-face{font-family:'Playfair Display';src:url('/fonts/reading/PlayfairDisplay.ttf');font-weight:100 900}</style><style data-wr-reading>
+body.wr-reading { margin:0; background:#F9F8F6; color:#0B1F3A; font-family:Spectral,Georgia,serif; font-size:19px; line-height:1.65; }
+.wr-reading * { box-sizing:border-box; }
+.wr-reading a { color:inherit; text-underline-offset:3px; }
+.wr-reading a:hover { color:#B0241E; }
+.wr-reading .reading-mast { max-width:720px; margin:auto; padding:28px 24px 22px; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-wordmark { font:900 clamp(28px,5vw,42px)/1.15 'Playfair Display',Georgia,serif; text-decoration:none; letter-spacing:-1px; }
+.wr-reading .reading-seal { display:inline-block; background:#B0241E; color:#F9F8F6; font:600 15px/1 Spectral,serif; padding:7px; margin-right:10px; vertical-align:middle; }
+.wr-reading .reading-nav { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:18px; font-size:15px; }
+.wr-reading .reading-nav a { text-decoration:none; }
+.wr-reading .reading-main, .wr-reading .br-wrap, .wr-reading .iss-wrap.view-wrap, .wr-reading .col-wrap { width:100%; max-width:720px; margin:0 auto; padding:32px 24px 64px; }
+.wr-reading h1, .wr-reading h2, .wr-reading .br-title, .wr-reading .iss-lead-title, .wr-reading .col-title { font-family:Spectral,Georgia,serif; color:#0B1F3A; font-weight:600; letter-spacing:-.7px; line-height:1.15; text-wrap:balance; }
+.wr-reading h1, .wr-reading .br-title, .wr-reading .iss-lead-title, .wr-reading .col-title { font-size:clamp(30px,5vw,44px); margin:16px 0 20px; }
+.wr-reading h2 { font-size:28px; }
+.wr-reading .reading-date, .wr-reading .reading-by, .wr-reading .reading-kicker, .wr-reading .reading-foot { font-size:14px; line-height:1.5; }
+.wr-reading .reading-kicker { margin:0 0 10px; font-weight:600; color:#B0241E; }
+.wr-reading .reading-story:nth-of-type(even) .reading-kicker { color:#0B1F3A; }
+.wr-reading .reading-story { padding:26px 0; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-story h2 { margin:0 0 14px; }
+.wr-reading .reading-story p { margin:12px 0; }
+.wr-reading .reading-by, .wr-reading .reading-date { color:#4c5c6d; }
+.wr-reading .reading-weekly { padding:26px 0; border-bottom:1px solid #d6d7d8; }
+.wr-reading .reading-weekly a { display:block; }
+.wr-reading .reading-foot { margin:32px auto; max-width:720px; padding:0 24px; }
+.wr-reading .br-body p, .wr-reading .iss-lead-body p, .wr-reading .col-para { font:400 19px/1.75 Spectral,Georgia,serif; color:#0B1F3A; text-align:left; }
+.wr-reading .br-title { display:block; }
+.wr-reading .br-special-dek, .wr-reading .iss-lead-dek, .wr-reading .col-deck { font:400 21px/1.5 Spectral,Georgia,serif; color:#0B1F3A; max-width:none; }
+.wr-reading .iss-lead-body { max-width:none; margin:28px 0 0; }
+.wr-reading .iss-lead { margin-top:28px; }
+.wr-reading .iss-title { font:600 20px/1.3 Spectral,Georgia,serif; letter-spacing:0; }
+.wr-reading .earned-hero { margin:28px 0 36px; }
+.wr-reading .earned-hero img { width:100%; height:auto; display:block; aspect-ratio:16/9; object-fit:cover; }
+.wr-reading .earned-hero figcaption { font:400 13px/1.5 Spectral,Georgia,serif; margin-top:8px; }
+.wr-reading img { max-width:100%; }
+.wr-reading .br-body h2, .wr-reading .view-art figcaption { font-family:Spectral,Georgia,serif; }
+.wr-reading .iss-lead-eyebrow { display:none; }
+.wr-reading .take-sources, .wr-reading .sources { overflow-wrap:anywhere; }
+.wr-reading .wr-strip { display:grid !important; grid-template-columns:minmax(0,1fr) minmax(160px,200px) max-content; }
+.wr-reading .wr-strip > span { min-width:0; }
+.wr-reading .wr-strip > span a { white-space:nowrap; }
+.wr-reading .wr-strip input[type="email"] { min-width:0; width:100%; max-width:none !important; }
+.wr-reading .wr-strip button { white-space:nowrap; }
+@media(max-width:600px) { .wr-reading .wr-strip { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:600px) { .wr-reading .reading-main,.wr-reading .br-wrap,.wr-reading .iss-wrap.view-wrap,.wr-reading .col-wrap { padding:24px 20px 48px; } .wr-reading .reading-mast { padding:22px 20px 18px; } }
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://wangreport.com/#website","name":"The Wang Report","alternateName":"Wang Report","url":"https://wangreport.com","description":"The Wang Report, independent news curation from Hong Kong covering geopolitics, finance, cyber, AI, and culture.","inLanguage":"en","publisher":{"@id":"https://wangreport.com/#organization"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Redis replaces package keys after development-system breach","description":"Users of Redis’s package repository must replace the keys that authenticate downloads. The change addresses signing credentials, while the review of previously distributed software continues.","datePublished":"2026-12-17T01:45:47.924Z","dateModified":"2026-12-17T01:45:47.924Z","mainEntityOfPage":"https://wangreport.com/briefings/2026-12-17-cyber-additional","url":"https://wangreport.com/briefings/2026-12-17-cyber-additional","image":["https://wangreport.com/img/og-default.png","https://wangreport.com/masthead/img/kai-tanner.png"],"articleSection":"CYBER INTEL","inLanguage":"en","isAccessibleForFree":true,"creditText":"AI-assisted editorial by The Wang Report","publishingPrinciples":"https://wangreport.com/editorial-standards","publisher":{"@type":"NewsMediaOrganization","@id":"https://wangreport.com/#organization","name":"The Wang Report","url":"https://wangreport.com","logo":{"@type":"ImageObject","url":"https://wangreport.com/img/og-default.png","width":1200,"height":630}},"author":{"@type":"Person","@id":"https://wangreport.com/masthead/kai-tanner#person","name":"Kai Tanner","jobTitle":"Cyber Intel Desk, Senior Correspondent","url":"https://wangreport.com/masthead/kai-tanner","worksFor":{"@id":"https://wangreport.com/#organization"},"disambiguatingDescription":"An authored editorial persona of The Wang Report; briefings under this byline are produced by AI under human editorial direction."}}</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HHENRPSK4D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HHENRPSK4D');
+  </script>
+</head>
+<body class="wr-reading">
+<header class="reading-mast"><a class="reading-wordmark" href="/"><span class="reading-seal" aria-hidden="true">王</span>The Wang Report</a><nav class="reading-nav" aria-label="Reader navigation"><a href="/">Morning</a><a href="/issue">The View</a><a href="/briefings/">Archive</a><a href="/indicators">Indicators</a></nav></header>
+
+
+
+<div class="br-wrap">
+  <a class="br-back" href="/desk/cyber">&larr; Cyber</a>
+
+  <div class="br-entry" style="border-bottom:none;margin-bottom:0;padding-bottom:0">
+    <div class="br-byline-row">
+      <div class="br-avatar"><img src="/masthead/img/thumbs/kai-tanner.jpg" alt="KT"/></div>
+      <div class="br-byline-text">
+        <span class="br-section-tag">CYBER INTEL</span>
+        <span class="br-journalist-name">Kai Tanner</span>
+        <span class="br-journalist-role">Cyber Intel Desk, Senior Correspondent</span>
+        <span class="br-entry-date">Thursday, December 17, 2026</span>
+      </div>
+    </div>
+    
+    <div class="standing-disclaimer" style="font:13px/1.5 Arial,sans-serif;color:#0B1F3A;margin:4px 0 8px">AI-assisted; some details may be unverified.</div><div class="article-origin" style="font:12px/1.5 Arial,sans-serif;color:#5A6470;margin:6px 0 12px"><a href="/how-its-made">AI-authored analysis</a> · Fictional correspondent, real sources</div>
+    
+    <h1 class="br-title">Redis replaces package keys after development-system breach</h1>
+    
+    
+    
+    <div class="br-body">
+      <p>Redis, the database software provider, has replaced the signing keys used to authenticate software downloads after a breach of its development systems. Customers installing or updating from packages.redis.io must remove the old key and configure its replacement before their next installation or update. Redis has found no confirmed package or container tampering in the records it reviewed, but its release review continues. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>The distinction matters because replacing a signing key and verifying a release answer different questions. A replacement changes which signatures customers should trust. It does not establish whether previously distributed software matches its intended source and build records.</p>
+        <p>Redis announced the completed replacement on 16 December 2026 at 18:00 UTC. It created separate keys for APT and RPM, two software package systems, re-signed APT repository metadata and re-signed the RPM packages currently available at packages.redis.io. Customers should use Redis’s distribution-specific replacement instructions and keep APT signature verification enabled. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>The connection to a benchmarking tool explains why the development breach raised a production software question. According to StepSecurity’s investigation, a legitimate release of Redis’s memtier_benchmark tool on 8 December imported the private key used to sign APT repository metadata at packages.redis.io. That repository also distributes Redis server packages. The benchmarking automation therefore used a signing key trusted by customers installing the database software. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" rel="noopener" aria-label="Source: Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity" title="Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity">[2]</a></span></p>
+        <p>On 14 December, an attacker pushed secret-dumping workflows to the benchmarking repository, including jobs naming its Build environment. StepSecurity found that the environment had neither branch restrictions nor required reviewers. A job on the attacker’s temporary branch could therefore use an environment involved in legitimate signing work. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" rel="noopener" aria-label="Source: Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity" title="Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity">[2]</a></span></p>
+        <p>Those findings identify a route to sensitive signing material. They do not establish that the attacker obtained the key or distributed a malicious package.</p>
+        <p>Redis dates the initial intrusion to 13 December, when an attacker accessed a service used to manage software test results and used a compromised access key to read stored credentials. The following day, compromised GitHub tokens were used to add malicious workflows to public and internal repositories. Redis confirms that workflows ran in internal repositories and exposed credentials. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>The public evidence has narrower limits. StepSecurity found payloads designed to print available secrets as hexadecimal text in job logs or commit encoded copies to temporary branches. Historical release logs show that signing material had been available to legitimate automation. They do not establish which secrets remained available during the attack or what the attacker successfully retrieved. The surviving public workflow run StepSecurity identified had no jobs, and deleted records limit reconstruction. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" rel="noopener" aria-label="Source: Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity" title="Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity">[2]</a></span></p>
+        <p>The potential consequence follows from how APT authenticates downloads. Signed repository metadata identifies the package files a package manager should accept. If an attacker obtained both the signing key and write access to the repository’s storage, they could publish altered metadata with a valid signature. A customer’s signature check would still recognise the trusted key. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" rel="noopener" aria-label="Source: Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity" title="Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity">[2]</a></span></p>
+        <p>That shared signing dependency made the benchmarking repository relevant beyond users of the benchmark itself. Its automation could use authentication material also relied on for distributing database software. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" rel="noopener" aria-label="Source: Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity" title="Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity">[2]</a></span></p>
+        <p>StepSecurity identified a control that blocked the attacker’s branch elsewhere. In vector-db-benchmark, the build environment allowed only master and release tags. Its reviewer requirement offered weaker protection: the sole reviewer was one of the compromised accounts, and self-review was allowed. The branch restriction supplied the effective barrier in that case. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" rel="noopener" aria-label="Source: Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity" title="Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity">[2]</a></span></p>
+        <p>Redis says its new signing process uses AWS Key Management Service to keep private signing keys outside GitHub Actions. That addresses the risk of a workflow extracting a private key stored there. The supplied evidence does not establish which workflows can request signatures under the new process. Protecting the key from extraction and controlling permission to use it remain separate requirements. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>The completed key replacement leaves the integrity of previously distributed releases as a separate question. Re-signing metadata and available packages changes their authentication. It cannot, by itself, verify the underlying software against its intended source and build records. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>Redis’s findings so far provide reassurance within defined boundaries. In the distribution-storage audit records it examined for 14 December, Redis found no attacker writes or deletions. Its Docker Hub review, covering activity through 15 December at 04:55 UTC, found no confirmed attacker activity. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>StepSecurity likewise found no malicious release in its bounded checks. Its review linked current module-build files to normal automation but did not inspect those files’ contents or the storage bucket’s earlier versions. Its observation that package indexes had not changed preceded Redis’s later re-signing update. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" rel="noopener" aria-label="Source: Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity" title="Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity">[2]</a> <a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>One release remains explicitly unresolved. Redis Cloud Terraform provider version 2.21.0 was published on 14 December. Redis confirmed that no malicious workflow was pushed to that repository, but verification of the release against its source and build records remains pending. That check has established neither compromise nor clearance. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>Redis separately confirmed theft of 8.4 MB of backup data from 26 entry-level databases purchased through third-party services. It says the exposure did not extend to other tiers and that all affected owners were contacted. Redis also says official Redis client libraries were unaffected. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>For questions about automatic updates, version pinning or a planned upgrade, Redis advises customers to contact Support with their current and target versions and identify the package, container image, Helm chart or Terraform provider they use. Its notice also asks customers who installed or updated Redis Software on or after 14 December to follow its customer guidance. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+        <p>Users of packages.redis.io have an immediate task: replace the trusted key before the next installation or update. That required change is complete on Redis’s side. The broader release review remains open. <span style="font:12px Arial,sans-serif"><a class="claim-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" aria-label="Source: Security Incident: Redis development systems | Redis" title="Security Incident: Redis development systems | Redis">[1]</a></span></p>
+    </div>
+    
+    
+    <div class="take-sources"><div class="take-sources-tag">Sources</div><ul><li><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" rel="noopener" target="_blank">Security Incident: Redis development systems | Redis</a> <span class="take-source-meta">(redis.io)</span></li><li><a href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" rel="noopener" target="_blank">Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts - StepSecurity</a> <span class="take-source-meta">(stepsecurity.io)</span></li></ul><p class="take-source-meta">Sources reviewed 17/12/2026, 09:58:50 HKT. Automated review; errors remain possible.</p></div>
+    <aside class="wr-sub" style="margin:36px 0 8px;padding:16px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-family:Arial,sans-serif">
+  <div style="font-size:14px;color:#0B1F3A;font-weight:bold;margin-bottom:4px">The Executive Brief, once a month</div>
+  <div style="font-size:13px;color:#555;margin-bottom:10px">Walter Wang writes the month whole, from every desk at the paper. One email, first Monday. <a href="/subscribe" style="color:#B0241E">What arrives</a></div>
+  <form method="post" action="/api/subscribe" style="display:flex;flex-wrap:wrap;gap:8px">
+    <input type="hidden" name="note" value="inline:briefings/2026-12-17-cyber-additional">
+    <label for="wr-sub-email" style="position:absolute;left:-9999px">Email address</label>
+    <input id="wr-sub-email" name="email" type="email" autocomplete="email" required spellcheck="false" placeholder="you@firm.com" style="flex:1 1 220px;max-width:340px;font-size:16px;padding:10px;border:1px solid #999;background:#fff;color:#222">
+    <button type="submit" style="min-height:44px;font-size:14px;padding:10px 18px;color:#fff;background:#0B1F3A;border:1px solid #0B1F3A;cursor:pointer">Send me the brief</button>
+  </form>
+</aside>
+    <!-- Margin note rendering disconnected (2026-07-26, Harry) - see renderEntryHtml above -->
+  </div>
+
+  <div class="br-footer" style="margin-top:60px">THE WANG REPORT &middot; BRIEFINGS</div>
+</div>
+
+<div class="ai-colophon">The Wang Report uses OpenAI models through Codex under human editorial oversight. See our <a href="/editorial-standards">Editorial Standards</a>.</div><style>
+.sf{border-top:1px solid #E3DDD2;margin-top:28px;background:#F4F2EE;font-family:Arial,sans-serif}
+.sf-in{max-width:1080px;margin:0 auto;padding:22px 16px 36px}
+.sf-mark{font:900 20px/1 'Playfair Display',Georgia,serif;color:#0B1F3A;text-decoration:none}
+.sf-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px 20px;margin:16px 0}
+.sf-col h5{font:700 12px Arial,sans-serif;color:#0B1F3A;margin:0 0 6px}
+.sf-col a{display:block;font:13px/1.9 Arial,sans-serif;color:#5A6470;text-decoration:none}
+.sf-col a:hover{color:#0B1F3A;text-decoration:underline}
+.sf-copy{font:12px Arial,sans-serif;color:#5A6470;border-top:1px solid #E3DDD2;padding-top:12px}
+</style><footer class="sf"><div class="sf-in">
+  <a class="sf-mark" href="/">The Wang Report</a>
+  <div class="sf-cols"><div class="sf-col"><h5>Desks</h5><a href="/desk/hk">Hong Kong</a><a href="/desk/cyber">Cyber</a><a href="/desk/world">World</a><a href="/desk/finance">Finance</a><a href="/desk/ai">AI</a><a href="/desk/sports">Sports</a><a href="/desk/life">Life</a></div><div class="sf-col"><h5>Read and listen</h5><a href="/search">Search articles</a><a href="/edition/latest">Latest edition</a><a href="/issue">The View</a><a href="/weekly-journal/">Weekly Journal</a><a href="/cyber-brief/">The Monthly</a><a href="/listen">Listen</a><a href="/briefings/">Every take</a><a href="/dads">Dads</a></div><div class="sf-col"><h5>Live data</h5><a href="/indicators">Indicators</a><a href="/flashpoints">Flashpoints</a><a href="/wire">Wire</a><a href="/ai-models">AI models</a><a href="/cve/">CVE intel</a><a href="/stocks">Stocks</a><a href="/hkjc-read">HKJC</a><a href="/hk-adults-calendar/">Calendars</a><a href="/board">Everything (the full Board)</a></div><div class="sf-col"><h5>The newsroom</h5><a href="/masthead">The masthead</a><a href="/group-chat">Group Chat</a><a href="/how-its-made">How it's made</a><a href="/editorial-standards">Editorial standards</a><a href="/corrections">Corrections</a></div><div class="sf-col"><h5>About</h5><a href="/about">About</a><a href="/subscribe">Subscribe</a><a href="/feed.xml">RSS</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></div></div>
+  <div class="sf-copy">&copy; 2026 The Wang Report &middot; Hong Kong</div>
+</div></footer>
+
+</body>
+</html>
